@@ -2,7 +2,7 @@
 
 U karibu kumaliza kozi hii, na natumai kwamba kufikia sasa unaelewa wazi kuwa AI inategemea mbinu kadhaa za kihisabati rasmi ambazo hutuwezesha kupata uhusiano katika data na kufundisha mifano kuiga baadhi ya tabia za binadamu. Katika hatua hii ya historia, tunachukulia AI kama chombo chenye nguvu sana cha kutoa mifumo kutoka kwa data, na kutumia mifumo hiyo kutatua matatizo mapya.
 
-## [Jaribio la kabla ya somo](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Jaribio la kabla ya somo](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Hata hivyo, katika hadithi za kisayansi mara nyingi tunaona simulizi ambapo AI inahatarisha ubinadamu. Kwa kawaida, hadithi hizo huzunguka aina fulani ya uasi wa AI, ambapo AI huamua kupingana na wanadamu. Hii inaashiria kwamba AI ina aina fulani ya hisia au inaweza kufanya maamuzi yasiyotabirika na watengenezaji wake.
 
@@ -37,7 +37,7 @@ Kwa maelezo zaidi kuhusu Maadili ya AI, tafadhali tembelea [somo hili](https://g
 
 Chukua [Njia hii ya Kujifunza](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) ili kujifunza zaidi kuhusu AI ya kuwajibika.
 
-## [Jaribio la baada ya somo](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Jaribio la baada ya somo](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **Kanusho**:  
 Hati hii imetafsiriwa kwa kutumia huduma ya kutafsiri ya AI [Co-op Translator](https://github.com/Azure/co-op-translator). Ingawa tunajitahidi kuhakikisha usahihi, tafadhali fahamu kuwa tafsiri za kiotomatiki zinaweza kuwa na makosa au kutokuwa sahihi. Hati ya asili katika lugha yake ya awali inapaswa kuzingatiwa kama chanzo cha mamlaka. Kwa taarifa muhimu, tafsiri ya kitaalamu ya binadamu inapendekezwa. Hatutawajibika kwa kutoelewana au tafsiri zisizo sahihi zinazotokana na matumizi ya tafsiri hii.

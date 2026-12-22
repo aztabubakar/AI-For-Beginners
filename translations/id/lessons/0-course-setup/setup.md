@@ -35,7 +35,7 @@ Kami telah memilih dua prinsip pedagogi saat membangun kurikulum ini: memastikan
 
 Dengan memastikan bahwa konten selaras dengan proyek, proses pembelajaran menjadi lebih menarik bagi pelajar dan pemahaman konsep akan meningkat. Selain itu, kuis dengan risiko rendah sebelum kelas menetapkan niat pelajar untuk mempelajari topik tertentu, sementara kuis kedua setelah kelas memastikan pemahaman lebih lanjut. Kurikulum ini dirancang agar fleksibel dan menyenangkan serta dapat diambil secara keseluruhan atau sebagian. Proyek dimulai dari yang kecil dan menjadi semakin kompleks pada akhir siklus 12 minggu.
 
-> **Catatan tentang kuis**: Semua kuis terdapat [dalam aplikasi ini](https://red-field-0a6ddfd03.1.azurestaticapps.net/), dengan total 50 kuis yang masing-masing terdiri dari tiga pertanyaan. Kuis-kuis ini terhubung dari dalam pelajaran, tetapi aplikasi kuis dapat dijalankan secara lokal; ikuti petunjuk di folder `etc/quiz-app`.
+> **Catatan tentang kuis**: Semua kuis terdapat [dalam aplikasi ini](https://ff-quizzes.netlify.app/en/ai/), dengan total 50 kuis yang masing-masing terdiri dari tiga pertanyaan. Kuis-kuis ini terhubung dari dalam pelajaran, tetapi aplikasi kuis dapat dijalankan secara lokal; ikuti petunjuk di folder `etc/quiz-app`.
 
 ## Akses Offline
 

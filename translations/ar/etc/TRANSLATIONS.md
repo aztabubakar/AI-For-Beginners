@@ -26,7 +26,7 @@
 
 3. قم بتحرير [ملف index.js الخاص بالترجمات](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) لتضمين لغتك.
 
-4. وأخيرًا، قم بتحرير جميع روابط الاختبارات في ملفات README.md المترجمة لتشير مباشرة إلى اختبارك المترجم: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 يصبح https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. وأخيرًا، قم بتحرير جميع روابط الاختبارات في ملفات README.md المترجمة لتشير مباشرة إلى اختبارك المترجم: https://ff-quizzes.netlify.app/en/ai/quiz/1 يصبح https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **شكرًا لكم**
 

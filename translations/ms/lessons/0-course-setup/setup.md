@@ -35,7 +35,7 @@ Kami telah memilih dua prinsip pedagogi semasa membina kurikulum ini: memastikan
 
 Dengan memastikan kandungan sejajar dengan projek, proses pembelajaran menjadi lebih menarik untuk pelajar dan pengekalan konsep akan dipertingkatkan. Selain itu, kuiz berisiko rendah sebelum kelas menetapkan niat pelajar untuk mempelajari topik, manakala kuiz kedua selepas kelas memastikan pengekalan lebih lanjut. Kurikulum ini direka untuk fleksibel dan menyeronokkan dan boleh diambil secara keseluruhan atau sebahagian. Projek bermula kecil dan menjadi semakin kompleks menjelang akhir kitaran 12 minggu.
 
-> **Catatan tentang kuiz**: Semua kuiz terdapat [dalam aplikasi ini](https://red-field-0a6ddfd03.1.azurestaticapps.net/), dengan jumlah 50 kuiz yang masing-masing mempunyai tiga soalan. Kuiz ini dihubungkan dari dalam pelajaran tetapi aplikasi kuiz boleh dijalankan secara tempatan; ikuti arahan dalam folder `etc/quiz-app`.
+> **Catatan tentang kuiz**: Semua kuiz terdapat [dalam aplikasi ini](https://ff-quizzes.netlify.app/en/ai/), dengan jumlah 50 kuiz yang masing-masing mempunyai tiga soalan. Kuiz ini dihubungkan dari dalam pelajaran tetapi aplikasi kuiz boleh dijalankan secara tempatan; ikuti arahan dalam folder `etc/quiz-app`.
 
 ## Akses Luar Talian
 

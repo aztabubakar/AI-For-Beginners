@@ -35,7 +35,7 @@ Pri tvorbe tohto učebného plánu sme sa riadili dvoma pedagogickými princípm
 
 Zabezpečením, že obsah je prepojený s projektmi, sa proces stáva pre študentov pútavejším a zlepšuje sa zapamätanie konceptov. Okrem toho, nízkostresový kvíz pred hodinou nastaví študentovu pozornosť na učenie sa témy, zatiaľ čo druhý kvíz po hodine zabezpečí ďalšie upevnenie vedomostí. Tento učebný plán bol navrhnutý tak, aby bol flexibilný a zábavný a mohol byť absolvovaný celý alebo len jeho časti. Projekty začínajú jednoduchými úlohami a postupne sa stávajú zložitejšími na konci 12-týždňového cyklu.
 
-> **Poznámka o kvízoch**: Všetky kvízy sú obsiahnuté [v tejto aplikácii](https://red-field-0a6ddfd03.1.azurestaticapps.net/), celkovo 50 kvízov, každý s tromi otázkami. Sú prepojené v rámci lekcií, ale aplikáciu na kvízy je možné spustiť lokálne; postupujte podľa pokynov v priečinku `etc/quiz-app`.
+> **Poznámka o kvízoch**: Všetky kvízy sú obsiahnuté [v tejto aplikácii](https://ff-quizzes.netlify.app/en/ai/), celkovo 50 kvízov, každý s tromi otázkami. Sú prepojené v rámci lekcií, ale aplikáciu na kvízy je možné spustiť lokálne; postupujte podľa pokynov v priečinku `etc/quiz-app`.
 
 ## Offline prístup
 

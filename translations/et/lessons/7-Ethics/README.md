@@ -2,7 +2,7 @@
 
 Oled peaaegu lõpetanud selle kursuse, ja loodetavasti näed nüüd selgelt, et tehisintellekt põhineb mitmetel formaalsetel matemaatilistel meetoditel, mis võimaldavad meil leida seoseid andmetes ja treenida mudeleid, et jäljendada mõningaid inimkäitumise aspekte. Praegusel ajal peame tehisintellekti väga võimsaks tööriistaks, mis aitab andmetest mustreid välja tuua ja neid mustreid uute probleemide lahendamiseks rakendada.
 
-## [Eelloengu viktoriin](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Eelloengu viktoriin](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Siiski näeme ulmekirjanduses tihti lugusid, kus tehisintellekt kujutab endast ohtu inimkonnale. Tavaliselt keskenduvad need lood mingisugusele tehisintellekti mässule, kus AI otsustab inimestele vastu astuda. See eeldab, et tehisintellektil on mingisugused emotsioonid või et ta suudab teha otsuseid, mida tema arendajad ei osanud ette näha.
 
@@ -37,7 +37,7 @@ Lisateabe saamiseks tehisintellekti eetika kohta külastage [seda õppetundi](ht
 
 Läbige see [õppejuhis](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste), et õppida rohkem vastutustundliku tehisintellekti kohta.
 
-## [Järelloengu viktoriin](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Järelloengu viktoriin](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

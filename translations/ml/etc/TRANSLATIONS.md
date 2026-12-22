@@ -26,7 +26,7 @@ README ഫയലുകളെപ്പോലെ അസൈൻമെന്റുക
 
 3. quiz-app-ന്റെ [translations index.js ഫയൽ](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) എഡിറ്റ് ചെയ്ത് നിങ്ങളുടെ ഭാഷ ചേർക്കുക.
 
-4. അവസാനം, നിങ്ങളുടെ വിവർത്തന README.md ഫയലുകളിലെ എല്ലാ ക്വിസ് ലിങ്കുകളും നേരിട്ട് നിങ്ങളുടെ വിവർത്തന ക്വിസിലേക്ക് പോയി പ്രവർത്തിക്കുന്നതായി മാറ്റുക: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 എന്നത് https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id ആകും.
+4. അവസാനം, നിങ്ങളുടെ വിവർത്തന README.md ഫയലുകളിലെ എല്ലാ ക്വിസ് ലിങ്കുകളും നേരിട്ട് നിങ്ങളുടെ വിവർത്തന ക്വിസിലേക്ക് പോയി പ്രവർത്തിക്കുന്നതായി മാറ്റുക: https://ff-quizzes.netlify.app/en/ai/quiz/1 എന്നത് https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id ആകും.
 
 **നന്ദി**
 

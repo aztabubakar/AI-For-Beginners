@@ -26,7 +26,7 @@
 
 3. فایل [translations index.js](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) اپلیکیشن آزمون را ویرایش کنید تا زبان خود را اضافه کنید.
 
-4. در نهایت، تمام لینک‌های آزمون در فایل‌های README.md ترجمه‌شده خود را ویرایش کنید تا مستقیماً به آزمون ترجمه‌شده شما اشاره کنند: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 به https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id تبدیل شود.
+4. در نهایت، تمام لینک‌های آزمون در فایل‌های README.md ترجمه‌شده خود را ویرایش کنید تا مستقیماً به آزمون ترجمه‌شده شما اشاره کنند: https://ff-quizzes.netlify.app/en/ai/quiz/1 به https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id تبدیل شود.
 
 **متشکریم**
 

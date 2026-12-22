@@ -26,7 +26,7 @@ Samanlainen kuin README-tiedostot, käännä myös tehtävät.
 
 3. Muokkaa visailusovelluksen [translations index.js -tiedostoa](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) lisätäksesi kielesi.
 
-4. Lopuksi, muokkaa KAIKKI visailulinkit käännetyissä README.md-tiedostoissasi osoittamaan suoraan käännettyyn visailuusi: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 muuttuu muotoon https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Lopuksi, muokkaa KAIKKI visailulinkit käännetyissä README.md-tiedostoissasi osoittamaan suoraan käännettyyn visailuusi: https://ff-quizzes.netlify.app/en/ai/quiz/1 muuttuu muotoon https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **KIITOS**
 

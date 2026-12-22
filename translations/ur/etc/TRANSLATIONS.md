@@ -26,7 +26,7 @@ Readme کی طرح، براہ کرم اسائنمنٹس کا بھی ترجمہ �
 
 3. کوئز ایپ کی [translations index.js فائل](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) میں اپنی زبان شامل کریں۔
 
-4. آخر میں، اپنے ترجمہ شدہ README.md فائلز میں تمام کوئز لنکس کو براہ راست اپنے ترجمہ شدہ کوئز کی طرف اشارہ کرنے کے لیے ایڈٹ کریں: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 کو https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id میں تبدیل کریں۔
+4. آخر میں، اپنے ترجمہ شدہ README.md فائلز میں تمام کوئز لنکس کو براہ راست اپنے ترجمہ شدہ کوئز کی طرف اشارہ کرنے کے لیے ایڈٹ کریں: https://ff-quizzes.netlify.app/en/ai/quiz/1 کو https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id میں تبدیل کریں۔
 
 **شکریہ**
 

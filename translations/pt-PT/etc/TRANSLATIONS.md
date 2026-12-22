@@ -26,7 +26,7 @@ Semelhante aos Readme's, por favor, traduza também as tarefas.
 
 3. Edite o [ficheiro index.js de traduções](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) da aplicação de questionários para adicionar o seu idioma.
 
-4. Por fim, edite TODOS os links dos questionários nos seus ficheiros README.md traduzidos para apontar diretamente para o seu questionário traduzido: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 torna-se https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Por fim, edite TODOS os links dos questionários nos seus ficheiros README.md traduzidos para apontar diretamente para o seu questionário traduzido: https://ff-quizzes.netlify.app/en/ai/quiz/1 torna-se https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **OBRIGADO**
 

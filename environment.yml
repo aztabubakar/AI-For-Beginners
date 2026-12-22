@@ -1,3 +1,6 @@
+# Python 3.12 matches the NumPy 1.26, SciPy 1.13 and pandas 2.2.2 pins.
+# The TensorFlow family stays on 2.21 to match TensorFlow Text in Binder.
+# A pip-only check does not validate this conda environment.
 name: ai4beg
 channels:
   - defaults
@@ -9,7 +12,8 @@ dependencies:
   - jupyter
   - matplotlib=3.9
   - numpy=1.26
-  - python
+  - pyarrow<26
+  - python=3.12
   - requests=2.32
   - scikit-learn
   - scipy=1.13
@@ -17,8 +21,6 @@ dependencies:
   - conda-forge::opencv
   - setuptools
   - pytorch::pytorch
-  - pytorch::torchtext
   - pytorch::torchvision
-  - pytorch::torchdata
   - pip:
     - -r requirements.txt

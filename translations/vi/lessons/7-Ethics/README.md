@@ -2,7 +2,7 @@
 
 Bạn đã gần hoàn thành khóa học này, và tôi hy vọng rằng đến thời điểm này bạn đã thấy rõ rằng AI dựa trên một số phương pháp toán học chính thức cho phép chúng ta tìm ra mối quan hệ trong dữ liệu và huấn luyện các mô hình để tái tạo một số khía cạnh của hành vi con người. Tại thời điểm lịch sử này, chúng ta coi AI là một công cụ rất mạnh mẽ để trích xuất các mẫu từ dữ liệu và áp dụng các mẫu đó để giải quyết các vấn đề mới.
 
-## [Câu hỏi trước bài giảng](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Câu hỏi trước bài giảng](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Tuy nhiên, trong khoa học viễn tưởng, chúng ta thường thấy những câu chuyện mà AI gây nguy hiểm cho nhân loại. Thông thường, những câu chuyện này xoay quanh một loại "cuộc nổi loạn của AI", khi AI quyết định đối đầu với con người. Điều này ngụ ý rằng AI có một loại cảm xúc hoặc có thể đưa ra các quyết định không lường trước được bởi các nhà phát triển.
 
@@ -37,7 +37,7 @@ Microsoft đã phát triển [Responsible AI Toolbox](https://github.com/microso
 
 Tham gia [Lộ trình học tập này](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) để tìm hiểu thêm về AI trách nhiệm.
 
-## [Câu hỏi sau bài giảng](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Câu hỏi sau bài giảng](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

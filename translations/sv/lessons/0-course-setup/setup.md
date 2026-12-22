@@ -35,7 +35,7 @@ Vi har valt två pedagogiska principer när vi byggde denna läroplan: att säke
 
 Genom att säkerställa att innehållet är kopplat till projekt görs processen mer engagerande för studenter och förståelsen av koncept förstärks. Dessutom sätter ett lågtröskelquiz före en lektion studentens fokus på att lära sig ett ämne, medan ett andra quiz efter lektionen säkerställer ytterligare förståelse. Denna läroplan är designad för att vara flexibel och rolig och kan tas i sin helhet eller delvis. Projekten börjar små och blir alltmer komplexa i slutet av den 12-veckors cykeln.
 
-> **En notering om quiz**: Alla quiz finns [i denna app](https://red-field-0a6ddfd03.1.azurestaticapps.net/), totalt 50 quiz med tre frågor vardera. De är länkade från lektionerna, men quiz-appen kan köras lokalt; följ instruktionerna i mappen `etc/quiz-app`.
+> **En notering om quiz**: Alla quiz finns [i denna app](https://ff-quizzes.netlify.app/en/ai/), totalt 50 quiz med tre frågor vardera. De är länkade från lektionerna, men quiz-appen kan köras lokalt; följ instruktionerna i mappen `etc/quiz-app`.
 
 ## Offlineåtkomst
 

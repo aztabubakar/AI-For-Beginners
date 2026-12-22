@@ -26,7 +26,7 @@ Podobnie jak README, prosimy o tłumaczenie również zadań.
 
 3. Edytuj [plik index.js tłumaczeń](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) aplikacji quizowej, aby dodać swój język.
 
-4. Na koniec edytuj WSZYSTKIE linki do quizów w przetłumaczonych plikach README.md, aby wskazywały bezpośrednio na przetłumaczony quiz: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 zmienia się na https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Na koniec edytuj WSZYSTKIE linki do quizów w przetłumaczonych plikach README.md, aby wskazywały bezpośrednio na przetłumaczony quiz: https://ff-quizzes.netlify.app/en/ai/quiz/1 zmienia się na https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **DZIĘKUJEMY**
 

@@ -35,7 +35,7 @@ Nous avons choisi deux principes pédagogiques lors de la création de ce progra
 
 En alignant le contenu sur des projets, le processus devient plus engageant pour les étudiants et la rétention des concepts est renforcée. De plus, un quiz à faible enjeu avant un cours oriente l'intention de l'étudiant vers l'apprentissage d'un sujet, tandis qu'un second quiz après le cours assure une meilleure rétention. Ce programme a été conçu pour être flexible et amusant, et peut être suivi en totalité ou en partie. Les projets commencent petits et deviennent de plus en plus complexes à la fin du cycle de 12 semaines.
 
-> **Une note sur les quiz** : Tous les quiz sont contenus [dans cette application](https://red-field-0a6ddfd03.1.azurestaticapps.net/), pour un total de 50 quiz de trois questions chacun. Ils sont liés dans les leçons, mais l'application de quiz peut être exécutée localement ; suivez les instructions dans le dossier `etc/quiz-app`.
+> **Une note sur les quiz** : Tous les quiz sont contenus [dans cette application](https://ff-quizzes.netlify.app/en/ai/), pour un total de 50 quiz de trois questions chacun. Ils sont liés dans les leçons, mais l'application de quiz peut être exécutée localement ; suivez les instructions dans le dossier `etc/quiz-app`.
 
 ## Accès hors ligne
 

@@ -35,7 +35,7 @@ Vi har valgt to pædagogiske principper, mens vi byggede dette pensum: at sikre,
 
 Ved at sikre, at indholdet er knyttet til projekter, bliver processen mere engagerende for studerende, og fastholdelsen af begreber vil blive forbedret. Derudover sætter en lav-stress quiz før en klasse intentionen hos den studerende mod at lære et emne, mens en anden quiz efter klassen sikrer yderligere fastholdelse. Dette pensum er designet til at være fleksibelt og sjovt og kan tages helt eller delvist. Projekterne starter små og bliver gradvist mere komplekse ved slutningen af den 12-ugers cyklus.
 
-> **En note om quizzer**: Alle quizzer er indeholdt [i denne app](https://red-field-0a6ddfd03.1.azurestaticapps.net/), med i alt 50 quizzer med tre spørgsmål hver. De er linket fra lektionerne, men quiz-appen kan køres lokalt; følg instruktionerne i `etc/quiz-app`-mappen.
+> **En note om quizzer**: Alle quizzer er indeholdt [i denne app](https://ff-quizzes.netlify.app/en/ai/), med i alt 50 quizzer med tre spørgsmål hver. De er linket fra lektionerne, men quiz-appen kan køres lokalt; følg instruktionerne i `etc/quiz-app`-mappen.
 
 ## Offline adgang
 

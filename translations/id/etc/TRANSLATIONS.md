@@ -26,7 +26,7 @@ Serupa dengan README, mohon terjemahkan juga tugas-tugasnya.
 
 3. Edit [file index.js terjemahan aplikasi kuis](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) untuk menambahkan bahasa Anda.
 
-4. Terakhir, edit SEMUA tautan kuis di file README.md yang telah diterjemahkan agar langsung mengarah ke kuis yang telah diterjemahkan: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 menjadi https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Terakhir, edit SEMUA tautan kuis di file README.md yang telah diterjemahkan agar langsung mengarah ke kuis yang telah diterjemahkan: https://ff-quizzes.netlify.app/en/ai/quiz/1 menjadi https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **TERIMA KASIH**
 

@@ -2,7 +2,7 @@
 
 Majdnem befejezted ezt a kurzust, és remélem, hogy mostanra világosan látod, hogy a mesterséges intelligencia számos formális matematikai módszeren alapul, amelyek lehetővé teszik számunkra, hogy kapcsolatokat találjunk az adatokban, és modelleket képezzünk ki az emberi viselkedés bizonyos aspektusainak utánzására. A történelem ezen pontján a mesterséges intelligenciát egy nagyon erőteljes eszköznek tekintjük, amely segít mintázatokat kinyerni az adatokból, és ezeket a mintázatokat új problémák megoldására alkalmazni.
 
-## [Előadás előtti kvíz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Előadás előtti kvíz](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 A tudományos fantasztikus irodalomban azonban gyakran találkozunk olyan történetekkel, ahol a mesterséges intelligencia veszélyt jelent az emberiségre. Ezek a történetek általában valamilyen mesterséges intelligencia-lázadás köré épülnek, amikor az MI úgy dönt, hogy szembeszáll az emberekkel. Ez azt sugallja, hogy az MI-nek valamilyen érzelmei vannak, vagy olyan döntéseket hozhat, amelyeket a fejlesztői nem láttak előre.
 
@@ -37,7 +37,7 @@ További információért az MI etikáról, kérlek látogasd meg [ezt a leckét
 
 Végezd el ezt a [Tanulási Útvonalat](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste), hogy többet megtudj a felelős MI-ről.
 
-## [Előadás utáni kvíz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Előadás utáni kvíz](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **Felelősség kizárása**:  
 Ez a dokumentum az AI fordítási szolgáltatás [Co-op Translator](https://github.com/Azure/co-op-translator) segítségével lett lefordítva. Bár törekszünk a pontosságra, kérjük, vegye figyelembe, hogy az automatikus fordítások hibákat vagy pontatlanságokat tartalmazhatnak. Az eredeti dokumentum az eredeti nyelvén tekintendő hiteles forrásnak. Kritikus információk esetén javasolt professzionális emberi fordítást igénybe venni. Nem vállalunk felelősséget semmilyen félreértésért vagy téves értelmezésért, amely a fordítás használatából eredhet.

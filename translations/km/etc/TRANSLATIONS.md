@@ -26,7 +26,7 @@
 
 3. កែសម្រួលឯកសារ [translations index.js](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) របស់ right-app ដើម្បីបន្ថែមភាសារបស់អ្នក។
 
-4. ចុងបញ្ចប់ កែសម្រួលតំណភ្ជាប់ចម្លើយសំណួរទាំងអស់នៅក្នុងឯកសារ README.md ដែលបានបកប្រែរបស់អ្នក ដើម្បីបញ្ជូនទៅចម្លើយសំណួរដែលបានបកប្រែរបស់អ្នកដោយផ្ទាល់៖ https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 ក្លាយជា https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. ចុងបញ្ចប់ កែសម្រួលតំណភ្ជាប់ចម្លើយសំណួរទាំងអស់នៅក្នុងឯកសារ README.md ដែលបានបកប្រែរបស់អ្នក ដើម្បីបញ្ជូនទៅចម្លើយសំណួរដែលបានបកប្រែរបស់អ្នកដោយផ្ទាល់៖ https://ff-quizzes.netlify.app/en/ai/quiz/1 ក្លាយជា https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **អរគុណ**
 

@@ -26,7 +26,7 @@
 
 3. 編輯測驗應用程式的 [translations index.js 文件](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js)，以新增您的語言。
 
-4. 最後，編輯您翻譯後的 README.md 文件中的所有測驗連結，直接指向您的翻譯測驗，例如：https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 變更為 https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. 最後，編輯您翻譯後的 README.md 文件中的所有測驗連結，直接指向您的翻譯測驗，例如：https://ff-quizzes.netlify.app/en/ai/quiz/1 變更為 https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **感謝您**
 

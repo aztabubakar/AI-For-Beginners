@@ -26,7 +26,7 @@
 
 3. 编辑测验应用的 [translations index.js 文件](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js)，以添加您的语言。
 
-4. 最后，编辑您翻译后的 README.md 文件中的所有测验链接，使其直接指向您的翻译版测验：https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 改为 https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. 最后，编辑您翻译后的 README.md 文件中的所有测验链接，使其直接指向您的翻译版测验：https://ff-quizzes.netlify.app/en/ai/quiz/1 改为 https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **感谢您！**
 

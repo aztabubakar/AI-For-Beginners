@@ -2,7 +2,7 @@
 
 Skoraj ste zaključili ta tečaj in upam, da zdaj jasno vidite, da je umetna inteligenca (UI) osnovana na številnih formalnih matematičnih metodah, ki nam omogočajo iskanje povezav v podatkih in učenje modelov za posnemanje določenih vidikov človeškega vedenja. V tem trenutku zgodovine umetno inteligenco obravnavamo kot zelo močno orodje za pridobivanje vzorcev iz podatkov in uporabo teh vzorcev za reševanje novih težav.
 
-## [Predavanje kviz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Predavanje kviz](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Vendar pa v znanstveni fantastiki pogosto vidimo zgodbe, kjer UI predstavlja nevarnost za človeštvo. Običajno so te zgodbe osredotočene na nekakšen upor UI, ko UI odloči, da se bo soočila s človeškimi bitji. To nakazuje, da ima UI nekakšna čustva ali lahko sprejema odločitve, ki jih njeni razvijalci niso predvideli.
 
@@ -37,7 +37,7 @@ Za več informacij o etiki UI obiščite [to lekcijo](https://github.com/microso
 
 Opravite [učni modul](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste), da se naučite več o odgovorni umetni inteligenci.
 
-## [Kviz po predavanju](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Kviz po predavanju](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **Omejitev odgovornosti**:  
 Ta dokument je bil preveden z uporabo storitve za strojno prevajanje [Co-op Translator](https://github.com/Azure/co-op-translator). Čeprav si prizadevamo za natančnost, vas prosimo, da upoštevate, da lahko avtomatizirani prevodi vsebujejo napake ali netočnosti. Izvirni dokument v njegovem izvirnem jeziku je treba obravnavati kot avtoritativni vir. Za ključne informacije priporočamo profesionalni človeški prevod. Ne prevzemamo odgovornosti za morebitna nesporazumevanja ali napačne razlage, ki izhajajo iz uporabe tega prevoda.

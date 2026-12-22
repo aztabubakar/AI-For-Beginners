@@ -26,7 +26,7 @@ Ligesom README-filerne, bedes du også oversætte opgaverne.
 
 3. Rediger quiz-appens [translations index.js-fil](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) for at tilføje dit sprog.
 
-4. Til sidst, rediger ALLE quiz-links i dine oversatte README.md-filer, så de peger direkte på din oversatte quiz: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 bliver https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Til sidst, rediger ALLE quiz-links i dine oversatte README.md-filer, så de peger direkte på din oversatte quiz: https://ff-quizzes.netlify.app/en/ai/quiz/1 bliver https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **TAK**
 

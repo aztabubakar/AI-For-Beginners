@@ -2,7 +2,7 @@
 
 이 과정을 거의 마쳤습니다. 이제 AI가 데이터를 통해 관계를 찾고 인간 행동의 일부를 재현하는 모델을 훈련시키는 여러 수학적 방법에 기반하고 있다는 것을 명확히 이해하셨기를 바랍니다. 현재 시점에서 AI는 데이터를 통해 패턴을 추출하고 새로운 문제를 해결하는 데 적용할 수 있는 매우 강력한 도구로 간주됩니다.
 
-## [강의 전 퀴즈](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [강의 전 퀴즈](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 하지만, 공상과학 소설에서는 AI가 인류에게 위험을 초래하는 이야기를 자주 접할 수 있습니다. 이러한 이야기들은 대개 AI가 인간에 대항하기로 결정하는 어떤 형태의 반란을 중심으로 전개됩니다. 이는 AI가 감정을 가지고 있거나 개발자가 예측하지 못한 결정을 내릴 수 있다는 것을 암시합니다.
 
@@ -37,7 +37,7 @@ AI 윤리에 대한 추가 정보를 원하시면, 과제와 함께 제공되는
 
 책임 있는 AI에 대해 더 배우고 싶다면, 이 [학습 경로](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste)를 확인하세요.
 
-## [강의 후 퀴즈](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [강의 후 퀴즈](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **면책 조항**:  
 이 문서는 AI 번역 서비스 [Co-op Translator](https://github.com/Azure/co-op-translator)를 사용하여 번역되었습니다. 정확성을 위해 노력하고 있지만, 자동 번역에는 오류나 부정확성이 포함될 수 있습니다. 원본 문서를 해당 언어로 작성된 상태에서 권위 있는 자료로 간주해야 합니다. 중요한 정보의 경우, 전문적인 인간 번역을 권장합니다. 이 번역 사용으로 인해 발생하는 오해나 잘못된 해석에 대해 당사는 책임을 지지 않습니다.

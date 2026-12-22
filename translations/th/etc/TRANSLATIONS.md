@@ -26,7 +26,7 @@
 
 3. แก้ไขไฟล์ [translations index.js](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) ของแอปแบบทดสอบเพื่อเพิ่มภาษาของคุณ
 
-4. สุดท้าย แก้ไขลิงก์แบบทดสอบทั้งหมดในไฟล์ README.md ที่แปลแล้วของคุณให้ชี้ตรงไปยังแบบทดสอบที่แปลแล้วของคุณ: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 เปลี่ยนเป็น https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. สุดท้าย แก้ไขลิงก์แบบทดสอบทั้งหมดในไฟล์ README.md ที่แปลแล้วของคุณให้ชี้ตรงไปยังแบบทดสอบที่แปลแล้วของคุณ: https://ff-quizzes.netlify.app/en/ai/quiz/1 เปลี่ยนเป็น https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **ขอบคุณ**
 

@@ -2,7 +2,7 @@
 
 Ai aproape terminat acest curs și sper că până acum ai înțeles clar că inteligența artificială (IA) se bazează pe o serie de metode matematice formale care ne permit să găsim relații în date și să antrenăm modele pentru a replica anumite aspecte ale comportamentului uman. În acest moment al istoriei, considerăm IA ca fiind un instrument foarte puternic pentru a extrage tipare din date și pentru a aplica aceste tipare în rezolvarea unor probleme noi.
 
-## [Chestionar înainte de curs](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Chestionar înainte de curs](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Totuși, în science fiction vedem adesea povești în care IA reprezintă un pericol pentru omenire. De obicei, aceste povești se concentrează pe un fel de rebeliune a IA, când aceasta decide să se confrunte cu ființele umane. Acest lucru implică faptul că IA are un fel de emoție sau poate lua decizii neprevăzute de dezvoltatorii săi.
 
@@ -37,7 +37,7 @@ Pentru mai multe informații despre Etica în IA, te rugăm să vizitezi [aceast
 
 Parcurge acest [Learn Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) pentru a afla mai multe despre IA responsabilă.
 
-## [Chestionar după curs](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Chestionar după curs](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **Declinare de responsabilitate**:  
 Acest document a fost tradus folosind serviciul de traducere AI [Co-op Translator](https://github.com/Azure/co-op-translator). Deși ne străduim să asigurăm acuratețea, vă rugăm să fiți conștienți că traducerile automate pot conține erori sau inexactități. Documentul original în limba sa natală ar trebui considerat sursa autoritară. Pentru informații critice, se recomandă traducerea profesională realizată de un specialist uman. Nu ne asumăm responsabilitatea pentru eventualele neînțelegeri sau interpretări greșite care pot apărea din utilizarea acestei traduceri.

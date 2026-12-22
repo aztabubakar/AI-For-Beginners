@@ -2,7 +2,7 @@
 
 Anda hampir menyelesaikan kursus ini, dan saya harap sekarang Anda sudah memahami bahwa AI didasarkan pada sejumlah metode matematika formal yang memungkinkan kita menemukan hubungan dalam data dan melatih model untuk meniru beberapa aspek perilaku manusia. Pada titik ini dalam sejarah, kita menganggap AI sebagai alat yang sangat kuat untuk mengekstrak pola dari data, dan menerapkan pola tersebut untuk menyelesaikan masalah baru.
 
-## [Pre-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Pre-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Namun, dalam fiksi ilmiah kita sering melihat cerita di mana AI menjadi ancaman bagi umat manusia. Biasanya cerita-cerita tersebut berpusat pada semacam pemberontakan AI, ketika AI memutuskan untuk melawan manusia. Ini mengimplikasikan bahwa AI memiliki semacam emosi atau dapat mengambil keputusan yang tidak terduga oleh pengembangnya.
 
@@ -37,7 +37,7 @@ Untuk informasi lebih lanjut tentang Etika AI, silakan kunjungi [pelajaran ini](
 
 Ikuti [Learn Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) ini untuk mempelajari lebih lanjut tentang AI yang bertanggung jawab.
 
-## [Post-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

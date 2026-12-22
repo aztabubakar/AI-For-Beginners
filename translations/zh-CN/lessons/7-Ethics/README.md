@@ -2,7 +2,7 @@
 
 你已经快完成这门课程了，希望到现在为止，你已经清楚地了解到人工智能是基于一系列正式的数学方法，这些方法使我们能够发现数据中的关系，并训练模型以复制人类行为的某些方面。在当下，我们认为人工智能是一种非常强大的工具，可以从数据中提取模式，并将这些模式应用于解决新的问题。
 
-## [课前测验](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [课前测验](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 然而，在科幻作品中，我们经常看到人工智能对人类构成威胁的故事。这些故事通常围绕某种人工智能叛变展开，即人工智能决定与人类对抗。这暗示人工智能具有某种情感或能够做出开发者未曾预料的决定。
 
@@ -37,7 +37,7 @@
 
 通过这个[学习路径](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste)了解更多关于负责任人工智能的内容。
 
-## [课后测验](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [课后测验](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **免责声明**：  
 本文档使用AI翻译服务 [Co-op Translator](https://github.com/Azure/co-op-translator) 进行翻译。尽管我们努力确保翻译的准确性，但请注意，自动翻译可能包含错误或不准确之处。应以原文档的原始语言版本为权威来源。对于关键信息，建议使用专业人工翻译。我们对因使用此翻译而引起的任何误解或误读不承担责任。

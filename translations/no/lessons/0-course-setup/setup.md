@@ -35,7 +35,7 @@ Vi har valgt to pedagogiske prinsipper mens vi bygde dette pensumet: å sikre at
 
 Ved å sikre at innholdet er knyttet til prosjekter, blir prosessen mer engasjerende for studentene, og begrepsforståelsen vil bli styrket. I tillegg setter en lavterskelquiz før en klasse studentens intensjon mot å lære et emne, mens en andre quiz etter klassen sikrer ytterligere forståelse. Dette pensumet er designet for å være fleksibelt og morsomt og kan tas i sin helhet eller delvis. Prosjektene starter små og blir stadig mer komplekse mot slutten av den 12-ukers syklusen.
 
-> **En merknad om quizer**: Alle quizer er inkludert [i denne appen](https://red-field-0a6ddfd03.1.azurestaticapps.net/), med totalt 50 quizer med tre spørsmål hver. De er lenket fra leksjonene, men quiz-appen kan kjøres lokalt; følg instruksjonene i `etc/quiz-app`-mappen.
+> **En merknad om quizer**: Alle quizer er inkludert [i denne appen](https://ff-quizzes.netlify.app/en/ai/), med totalt 50 quizer med tre spørsmål hver. De er lenket fra leksjonene, men quiz-appen kan kjøres lokalt; følg instruksjonene i `etc/quiz-app`-mappen.
 
 ## Tilgang uten nett
 

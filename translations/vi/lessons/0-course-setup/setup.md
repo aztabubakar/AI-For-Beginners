@@ -35,7 +35,7 @@ Chúng tôi đã chọn hai nguyên tắc giảng dạy khi xây dựng chương
 
 Bằng cách đảm bảo nội dung gắn liền với các dự án, quá trình học trở nên hấp dẫn hơn đối với sinh viên và khả năng ghi nhớ các khái niệm sẽ được tăng cường. Ngoài ra, một bài kiểm tra nhỏ trước lớp sẽ giúp sinh viên tập trung vào việc học một chủ đề, trong khi một bài kiểm tra thứ hai sau lớp sẽ đảm bảo khả năng ghi nhớ lâu hơn. Chương trình học này được thiết kế linh hoạt và thú vị, có thể học toàn bộ hoặc từng phần. Các dự án bắt đầu từ đơn giản và trở nên phức tạp hơn vào cuối chu kỳ 12 tuần.
 
-> **Lưu ý về các bài kiểm tra**: Tất cả các bài kiểm tra được chứa [trong ứng dụng này](https://red-field-0a6ddfd03.1.azurestaticapps.net/), với tổng cộng 50 bài kiểm tra, mỗi bài gồm ba câu hỏi. Chúng được liên kết từ trong các bài học nhưng ứng dụng kiểm tra có thể chạy cục bộ; làm theo hướng dẫn trong thư mục `etc/quiz-app`.
+> **Lưu ý về các bài kiểm tra**: Tất cả các bài kiểm tra được chứa [trong ứng dụng này](https://ff-quizzes.netlify.app/en/ai/), với tổng cộng 50 bài kiểm tra, mỗi bài gồm ba câu hỏi. Chúng được liên kết từ trong các bài học nhưng ứng dụng kiểm tra có thể chạy cục bộ; làm theo hướng dẫn trong thư mục `etc/quiz-app`.
 
 ## Truy cập ngoại tuyến
 

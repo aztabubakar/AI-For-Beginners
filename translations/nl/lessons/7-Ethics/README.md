@@ -2,7 +2,7 @@
 
 Je bent bijna klaar met deze cursus, en ik hoop dat je inmiddels duidelijk ziet dat AI gebaseerd is op een aantal formele wiskundige methoden die ons in staat stellen om relaties in data te vinden en modellen te trainen om bepaalde aspecten van menselijk gedrag na te bootsen. Op dit moment in de geschiedenis beschouwen we AI als een zeer krachtig hulpmiddel om patronen uit data te halen en deze patronen toe te passen om nieuwe problemen op te lossen.
 
-## [Pre-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Pre-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 In sciencefiction zien we echter vaak verhalen waarin AI een gevaar vormt voor de mensheid. Meestal draaien deze verhalen om een soort AI-opstand, waarbij AI besluit de confrontatie met mensen aan te gaan. Dit impliceert dat AI emoties heeft of beslissingen kan nemen die niet door de ontwikkelaars zijn voorzien.
 
@@ -37,7 +37,7 @@ Voor meer informatie over AI-ethiek, bezoek [deze les](https://github.com/micros
 
 Volg dit [Learn Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) om meer te leren over verantwoorde AI.
 
-## [Post-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

@@ -2,7 +2,7 @@
 
 Malapit mo nang matapos ang kursong ito, at sana sa puntong ito ay malinaw na sa iyo na ang AI ay nakabatay sa iba't ibang pormal na matematikal na pamamaraan na nagbibigay-daan sa atin upang matuklasan ang mga relasyon sa datos at sanayin ang mga modelo upang gayahin ang ilang aspeto ng kilos ng tao. Sa kasalukuyang panahon, itinuturing natin ang AI bilang isang napakalakas na kasangkapan upang kumuha ng mga pattern mula sa datos, at gamitin ang mga pattern na ito upang lutasin ang mga bagong problema.
 
-## [Pre-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Pre-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Gayunpaman, sa science fiction, madalas nating nakikita ang mga kuwento kung saan ang AI ay nagdudulot ng panganib sa sangkatauhan. Karaniwan, ang mga kuwentong ito ay nakasentro sa isang uri ng pag-aalsa ng AI, kung saan ang AI ay nagpasya na kalabanin ang mga tao. Ipinapahiwatig nito na ang AI ay may emosyon o kaya nitong gumawa ng mga desisyon na hindi inaasahan ng mga tagapagpaunlad nito.
 
@@ -37,7 +37,7 @@ Para sa karagdagang impormasyon tungkol sa Etika ng AI, bisitahin ang [araling i
 
 Kunin ang [Learn Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) upang matuto pa tungkol sa responsableng AI.
 
-## [Post-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

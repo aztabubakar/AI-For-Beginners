@@ -26,7 +26,7 @@ README'ler gibi, lütfen ödevleri de çevirin.
 
 3. Quiz-app'in [translations index.js dosyasını](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) düzenleyerek dilinizi ekleyin.
 
-4. Son olarak, çevrilmiş README.md dosyalarınızdaki TÜM sınav bağlantılarını doğrudan çevrilmiş sınavınıza yönlendirecek şekilde düzenleyin: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 şu hale gelir: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Son olarak, çevrilmiş README.md dosyalarınızdaki TÜM sınav bağlantılarını doğrudan çevrilmiş sınavınıza yönlendirecek şekilde düzenleyin: https://ff-quizzes.netlify.app/en/ai/quiz/1 şu hale gelir: https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **TEŞEKKÜRLER**
 

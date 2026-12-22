@@ -26,7 +26,7 @@ Podobne ako README, prosím, preložte aj zadania.
 
 3. Upravte [index.js súbor prekladov](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) aplikácie kvízov, aby ste pridali svoj jazyk.
 
-4. Nakoniec upravte VŠETKY odkazy na kvízy vo svojich preložených README.md súboroch tak, aby smerovali priamo na váš preložený kvíz: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 sa stane https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Nakoniec upravte VŠETKY odkazy na kvízy vo svojich preložených README.md súboroch tak, aby smerovali priamo na váš preložený kvíz: https://ff-quizzes.netlify.app/en/ai/quiz/1 sa stane https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **ĎAKUJEME**
 

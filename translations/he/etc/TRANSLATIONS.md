@@ -26,7 +26,7 @@
 
 3. ערכו את [קובץ index.js של תרגומי אפליקציית המבחנים](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) כדי להוסיף את השפה שלכם.
 
-4. לבסוף, ערכו את כל הקישורים למבחנים בקבצי README.md המתורגמים שלכם כך שיפנו ישירות למבחן המתורגם שלכם: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 הופך ל-https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. לבסוף, ערכו את כל הקישורים למבחנים בקבצי README.md המתורגמים שלכם כך שיפנו ישירות למבחן המתורגם שלכם: https://ff-quizzes.netlify.app/en/ai/quiz/1 הופך ל-https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **תודה רבה**
 

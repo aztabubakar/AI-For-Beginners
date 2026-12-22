@@ -26,7 +26,7 @@ README များနှင့်တူပင်၊ assignments များက
 
 3. quiz-app ရဲ့ [translations index.js ဖိုင်](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) ကို ပြင်ဆင်ပြီး သင်၏ဘာသာစကားကို ထည့်ပါ။
 
-4. နောက်ဆုံးတွင် သင်ဘာသာပြန်ထားသော README.md ဖိုင်များအတွင်းရှိ quiz links အားလုံးကို သင်ဘာသာပြန်ထားသော quiz ကို တိုက်ရိုက်ညွှန်းရန် ပြင်ဆင်ပါ။ ဥပမာ - https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 သည် https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id ဖြစ်လာရမည်။
+4. နောက်ဆုံးတွင် သင်ဘာသာပြန်ထားသော README.md ဖိုင်များအတွင်းရှိ quiz links အားလုံးကို သင်ဘာသာပြန်ထားသော quiz ကို တိုက်ရိုက်ညွှန်းရန် ပြင်ဆင်ပါ။ ဥပမာ - https://ff-quizzes.netlify.app/en/ai/quiz/1 သည် https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id ဖြစ်လာရမည်။
 
 **ကျေးဇူးတင်ပါသည်**
 

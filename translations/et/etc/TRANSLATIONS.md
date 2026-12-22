@@ -26,7 +26,7 @@ Sarnaselt README-failidele, palun tõlkige ka ülesanded.
 
 3. Muutke viktoriinirakenduse [translations index.js faili](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js), et lisada oma keel.
 
-4. Lõpuks muutke KÕIKI viktoriinilinke oma tõlgitud README.md failides, et need viitaksid otse teie tõlgitud viktoriinile: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 muutub https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Lõpuks muutke KÕIKI viktoriinilinke oma tõlgitud README.md failides, et need viitaksid otse teie tõlgitud viktoriinile: https://ff-quizzes.netlify.app/en/ai/quiz/1 muutub https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **AITÄH**
 

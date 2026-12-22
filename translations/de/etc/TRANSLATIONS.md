@@ -26,7 +26,7 @@ wobei _[language]_ eine zweibuchstabige Sprachabkürzung gemäß dem ISO 639-1-S
 
 3. Bearbeiten Sie die [translations index.js Datei](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) der Quiz-App, um Ihre Sprache hinzuzufügen.
 
-4. Bearbeiten Sie schließlich ALLE Quiz-Links in Ihren übersetzten README.md-Dateien, damit sie direkt auf Ihr übersetztes Quiz verweisen: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 wird zu https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Bearbeiten Sie schließlich ALLE Quiz-Links in Ihren übersetzten README.md-Dateien, damit sie direkt auf Ihr übersetztes Quiz verweisen: https://ff-quizzes.netlify.app/en/ai/quiz/1 wird zu https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **DANKE**
 

@@ -35,7 +35,7 @@ Escolhemos dois princípios pedagógicos ao construir este currículo: garantir 
 
 Ao garantir que o conteúdo esteja alinhado com projetos, o processo se torna mais envolvente para os estudantes e a retenção dos conceitos será aumentada. Além disso, um questionário de baixa pressão antes de uma aula direciona a intenção do estudante para aprender um tópico, enquanto um segundo questionário após a aula garante uma maior retenção. Este currículo foi projetado para ser flexível e divertido, podendo ser realizado total ou parcialmente. Os projetos começam pequenos e se tornam progressivamente mais complexos ao final do ciclo de 12 semanas.
 
-> **Uma nota sobre os questionários**: Todos os questionários estão contidos [neste aplicativo](https://red-field-0a6ddfd03.1.azurestaticapps.net/), com um total de 50 questionários de três perguntas cada. Eles estão vinculados dentro das lições, mas o aplicativo de questionários pode ser executado localmente; siga as instruções na pasta `etc/quiz-app`.
+> **Uma nota sobre os questionários**: Todos os questionários estão contidos [neste aplicativo](https://ff-quizzes.netlify.app/en/ai/), com um total de 50 questionários de três perguntas cada. Eles estão vinculados dentro das lições, mas o aplicativo de questionários pode ser executado localmente; siga as instruções na pasta `etc/quiz-app`.
 
 ## Acesso offline
 

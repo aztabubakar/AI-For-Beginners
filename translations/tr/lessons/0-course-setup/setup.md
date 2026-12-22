@@ -35,7 +35,7 @@ Bu müfredatı oluştururken iki pedagojik ilkeyi benimsedik: içeriğin **proje
 
 İçeriğin projelerle uyumlu olmasını sağlayarak, süreç öğrenciler için daha ilgi çekici hale gelir ve kavramların kalıcılığı artırılır. Ayrıca, ders öncesi düşük riskli bir sınav, öğrencinin bir konuyu öğrenmeye yönelik niyetini belirlerken, ders sonrası ikinci bir sınav daha fazla kalıcılığı sağlar. Bu müfredat esnek ve eğlenceli olacak şekilde tasarlandı ve tamamı ya da bir kısmı alınabilir. Projeler küçük başlar ve 12 haftalık döngünün sonunda giderek daha karmaşık hale gelir.
 
-> **Sınavlar hakkında bir not**: Tüm sınavlar [bu uygulamada](https://red-field-0a6ddfd03.1.azurestaticapps.net/) yer alır, her biri üç sorudan oluşan toplam 50 sınav. Derslerin içinden bağlantılıdır, ancak sınav uygulaması yerel olarak çalıştırılabilir; `etc/quiz-app` klasöründeki talimatları izleyin.
+> **Sınavlar hakkında bir not**: Tüm sınavlar [bu uygulamada](https://ff-quizzes.netlify.app/en/ai/) yer alır, her biri üç sorudan oluşan toplam 50 sınav. Derslerin içinden bağlantılıdır, ancak sınav uygulaması yerel olarak çalıştırılabilir; `etc/quiz-app` klasöründeki talimatları izleyin.
 
 ## Çevrimdışı erişim
 

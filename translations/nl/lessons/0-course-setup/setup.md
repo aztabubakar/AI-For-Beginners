@@ -35,7 +35,7 @@ We hebben twee pedagogische principes gekozen bij het ontwikkelen van dit curric
 
 Door ervoor te zorgen dat de inhoud aansluit bij projecten, wordt het proces boeiender voor studenten en wordt het begrip van concepten versterkt. Bovendien zet een laagdrempelige quiz voorafgaand aan een les de student aan om zich op het onderwerp te richten, terwijl een tweede quiz na de les zorgt voor verdere retentie. Dit curriculum is ontworpen om flexibel en leuk te zijn en kan in zijn geheel of gedeeltelijk worden gevolgd. De projecten beginnen klein en worden steeds complexer tegen het einde van de 12-weekse cyclus.
 
-> **Een opmerking over quizzen**: Alle quizzen zijn opgenomen [in deze app](https://red-field-0a6ddfd03.1.azurestaticapps.net/), met in totaal 50 quizzen van elk drie vragen. Ze zijn gelinkt vanuit de lessen, maar de quiz-app kan lokaal worden uitgevoerd; volg de instructies in de map `etc/quiz-app`.
+> **Een opmerking over quizzen**: Alle quizzen zijn opgenomen [in deze app](https://ff-quizzes.netlify.app/en/ai/), met in totaal 50 quizzen van elk drie vragen. Ze zijn gelinkt vanuit de lessen, maar de quiz-app kan lokaal worden uitgevoerd; volg de instructies in de map `etc/quiz-app`.
 
 ## Offline toegang
 

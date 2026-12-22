@@ -26,7 +26,7 @@ README ਦੀ ਤਰ੍ਹਾਂ, ਕਿਰਪਾ ਕਰਕੇ ਅਸਾਈਨ�
 
 3. ਕਵਿਜ਼-ਐਪ ਦੀ [translations index.js ਫਾਈਲ](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) ਨੂੰ ਸੋਧੋ ਅਤੇ ਆਪਣੀ ਭਾਸ਼ਾ ਸ਼ਾਮਲ ਕਰੋ।
 
-4. ਅੰਤ ਵਿੱਚ, ਆਪਣੇ ਅਨੁਵਾਦਿਤ README.md ਫਾਈਲਾਂ ਵਿੱਚ ਸਾਰੇ ਕਵਿਜ਼ ਲਿੰਕਾਂ ਨੂੰ ਸੋਧੋ ਤਾਂ ਜੋ ਉਹ ਸਿੱਧੇ ਤੁਹਾਡੇ ਅਨੁਵਾਦਿਤ ਕਵਿਜ਼ ਵੱਲ ਸੰਕੇਤ ਕਰਨ: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 ਨੂੰ https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id ਵਿੱਚ ਬਦਲੋ।
+4. ਅੰਤ ਵਿੱਚ, ਆਪਣੇ ਅਨੁਵਾਦਿਤ README.md ਫਾਈਲਾਂ ਵਿੱਚ ਸਾਰੇ ਕਵਿਜ਼ ਲਿੰਕਾਂ ਨੂੰ ਸੋਧੋ ਤਾਂ ਜੋ ਉਹ ਸਿੱਧੇ ਤੁਹਾਡੇ ਅਨੁਵਾਦਿਤ ਕਵਿਜ਼ ਵੱਲ ਸੰਕੇਤ ਕਰਨ: https://ff-quizzes.netlify.app/en/ai/quiz/1 ਨੂੰ https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id ਵਿੱਚ ਬਦਲੋ।
 
 **ਧੰਨਵਾਦ**
 

@@ -35,7 +35,7 @@ Két pedagógiai alapelvet választottunk az oktatási anyag kidolgozása során
 
 Azáltal, hogy a tartalom projektekhez igazodik, a folyamat érdekesebbé válik a diákok számára, és a fogalmak megértése is fokozódik. Ezenkívül egy alacsony tétű kvíz az óra előtt segít a diákoknak a téma iránti érdeklődés felkeltésében, míg egy második kvíz az óra után tovább erősíti a megértést. Ez az oktatási anyag rugalmas és szórakoztató, és teljes egészében vagy részleteiben is elvégezhető. A projektek kicsiben kezdődnek, és a 12 hetes ciklus végére egyre összetettebbé válnak.
 
-> **Megjegyzés a kvízekről**: Minden kvíz [ebben az alkalmazásban](https://red-field-0a6ddfd03.1.azurestaticapps.net/) található, összesen 50 darab három kérdéses kvíz. Az órákon belül hivatkozva vannak, de a kvíz alkalmazás helyben is futtatható; kövesd az `etc/quiz-app` mappában található utasításokat.
+> **Megjegyzés a kvízekről**: Minden kvíz [ebben az alkalmazásban](https://ff-quizzes.netlify.app/en/ai/) található, összesen 50 darab három kérdéses kvíz. Az órákon belül hivatkozva vannak, de a kvíz alkalmazás helyben is futtatható; kövesd az `etc/quiz-app` mappában található utasításokat.
 
 ## Offline hozzáférés
 

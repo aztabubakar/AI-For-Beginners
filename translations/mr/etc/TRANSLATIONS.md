@@ -26,7 +26,7 @@ README प्रमाणेच, कृपया assignments चेही भा
 
 3. quiz-app च्या [translations index.js file](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) संपादित करून आपली भाषा जोडा.
 
-4. शेवटी, आपल्या भाषांतरित README.md फाइल्समधील सर्व quiz लिंक संपादित करा जेणेकरून त्या थेट आपल्या भाषांतरित quiz कडे निर्देशित होतील: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 हे https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id असे करा.
+4. शेवटी, आपल्या भाषांतरित README.md फाइल्समधील सर्व quiz लिंक संपादित करा जेणेकरून त्या थेट आपल्या भाषांतरित quiz कडे निर्देशित होतील: https://ff-quizzes.netlify.app/en/ai/quiz/1 हे https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id असे करा.
 
 **धन्यवाद**
 

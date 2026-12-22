@@ -71,7 +71,7 @@ This guide helps you resolve common issues encountered while using or contributi
    pip install -r requirements.txt
    ```
 3. **Check Python version.**  
-   Use Python 3.7 or newer.  
+   Use Python 3.11 or 3.12. Keras 3.15 and Transformers 5.27 need Python 3.11 or newer. The course's NumPy 1.26, SciPy 1.13 and pandas 2.2.2 pins do not provide ready-made packages for Python 3.13 or newer, even though newer TensorFlow releases support it.
    ```bash
    python --version
    ```
@@ -120,6 +120,15 @@ This guide helps you resolve common issues encountered while using or contributi
    pip install -r requirements.txt
    ```
    If this fails, manually install missing packages as described in README.
+3. **`No module named 'importlib_resources'` when a notebook calls `tfds.load`.**
+   `tensorflow-datasets` imports this package but declares it only for Python below 3.9. The updated course and NLP TensorFlow requirements both list it. Reinstall those requirements or run:
+   ```bash
+   pip install importlib_resources==7.1.0
+   ```
+4. **`cannot import name 'runtime_version' from 'google.protobuf'` when you import `tensorflow_datasets`.**
+   Older course environments used TensorFlow 2.17, which kept protobuf below 5 and conflicted with newer TensorFlow Datasets metadata. Create a fresh environment with the updated `requirements.txt`, rather than upgrading protobuf alone. TensorFlow now stays on 2.21 to match Binder's `tensorflow-text==2.21.1`; the separate NLP requirements also keep `tf-keras` on 2.21. Do not update one of these to 2.22 on its own.
+5. **`ValueError: NoneType copy mode not allowed` when saving a Keras model.**
+   Keras 3.16 passes `copy=None` to NumPy when saving weights, but the course's NumPy 1.26 does not support that argument value. The requirements pin Keras 3.15, which saves and reloads models with NumPy 1.26. Reinstall the updated requirements rather than changing NumPy in an existing course environment.
 
 ---
 
@@ -179,7 +188,7 @@ This guide helps you resolve common issues encountered while using or contributi
 2. **Check memory usage.**  
    Close unused applications.
 3. **Run notebooks on cloud platforms.**  
-   Use [Google Colab](https://colab.research.google.com/) or [Azure Notebooks](https://notebooks.azure.com/).
+   Use [Google Colab](https://colab.research.google.com/) or [notebooks in Azure Machine Learning](https://learn.microsoft.com/azure/machine-learning/how-to-run-jupyter-notebooks).
 
 ---
 
@@ -199,17 +208,39 @@ This guide helps you resolve common issues encountered while using or contributi
 
 **Solutions:**
 1. **Use a cloud platform.**
-   - Upload notebook to Colab or Azure Notebooks.
+   - Upload the notebook to Colab, or run it in Azure Machine Learning notebooks.
 2. **Reduce dataset size.**
    - Use sample data for practice.
 3. **Close unnecessary programs.**
    - Free up system RAM.
 
+### 9. A TensorFlow Notebook Seems Stuck on a Convolution
+
+**Background:** TensorFlow can use Intel's oneDNN library to speed up some operations on a CPU. It is switched on by default, and TensorFlow prints a line that starts with `oneDNN custom operations are on` when it starts.
+
+**Symptoms:**
+- A cell that runs a convolutional network on the CPU, for example the first prediction of VGG16 in the `AdversarialCat_TF` notebook in the transfer learning lesson, runs for many minutes with one or two CPU cores busy
+- The same cell finishes in seconds on another computer
+
+**Possible Causes:**
+- On the one Windows computer where we measured this, TensorFlow 2.22.0 needed 281 seconds for the first VGG16 prediction with the default setting, and 0.5 seconds with oneDNN switched off. We do not know which processors and TensorFlow versions are affected, so treat this as something to try, not as a rule.
+- A slow first import or a model that is still downloading. That is a different problem: wait for the download to finish first.
+
+**Solutions:**
+1. **Stop the notebook and restart the kernel.**
+2. **Switch oneDNN off before TensorFlow is imported.** Put these lines in the first cell, above the first `import tensorflow`:
+   ```python
+   import os
+   os.environ["TF_ENABLE_ONEDNN_OPTS"] = "0"
+   ```
+   If TensorFlow was already imported in this kernel, restart the kernel first, because the setting is read only once.
+3. **Leave it alone if your notebooks run at a normal speed.** The two settings run the calculations in a different order, so the numbers that you see can differ slightly.
+
 ---
 
 ## Textbook Website Problems
 
-### 9. Chapter Not Loading
+### 10. Chapter Not Loading
 
 **Background:** The online textbook displays lessons and chapters.
 
@@ -229,7 +260,7 @@ This guide helps you resolve common issues encountered while using or contributi
 
 ## Contributing Issues
 
-### 10. PR Not Accepted or Builds Failing
+### 11. PR Not Accepted or Builds Failing
 
 **Background:** Contributions must pass tests and follow guidelines.
 
@@ -270,4 +301,4 @@ This guide helps you resolve common issues encountered while using or contributi
 
 ---
 
-_Last Updated: 2025-09-20_
+_Last Updated: 2026-12-12_

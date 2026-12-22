@@ -1,13 +1,17 @@
-gensim==3.8.3
-huggingface==0.0.1
+gensim>=4.3.0,<5
 matplotlib
-nltk==3.10.3
-numpy==1.22.0
-opencv-python==4.5.1.48
-Pillow==12.3.0
+nltk==3.10.4
+numpy>=1.26.0
+opencv-python
+pandas
+pyarrow==25.0.1
+Pillow==13.0.0
 scikit-learn
 scipy
-TensorFlow
-TensorFlow_datasets
-TensorFlow_text
-transformers==5.10.1
+keras==3.15.0
+tf-keras==2.21.0
+TensorFlow==2.21.0
+TensorFlow_datasets==4.9.10
+# tensorflow-datasets imports importlib_resources but declares it only for Python below 3.9
+importlib_resources==7.1.0
+TensorFlow_text==2.21.1; sys_platform != "win32"

@@ -2,7 +2,7 @@
 
 你已經快完成這門課程了，希望到目前為止，你已清楚了解到人工智能是基於一系列正式的數學方法，這些方法能幫助我們在數據中找到關係，並訓練模型來模仿某些人類行為。在這個歷史時刻，我們認為人工智能是一個非常強大的工具，可以從數據中提取模式，並應用這些模式來解決新的問題。
 
-## [課前測驗](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [課前測驗](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 然而，在科幻作品中，我們經常看到人工智能對人類構成威脅的故事。通常這些故事圍繞某種人工智能叛變展開，當人工智能決定與人類對抗時，這暗示人工智能擁有某種情感或能做出開發者未預見的決定。
 
@@ -37,7 +37,7 @@ Microsoft 開發了[負責任人工智能工具箱](https://github.com/microsoft
 
 參加這個[學習路徑](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste)，以了解更多關於負責任人工智能的內容。
 
-## [課後測驗](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [課後測驗](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **免責聲明**：  
 本文件已使用人工智能翻譯服務 [Co-op Translator](https://github.com/Azure/co-op-translator) 進行翻譯。我們致力於提供準確的翻譯，但請注意，自動翻譯可能包含錯誤或不準確之處。應以原文文件作為權威來源。對於關鍵資訊，建議尋求專業人工翻譯。我們對因使用此翻譯而引起的任何誤解或誤釋不承擔責任。

@@ -35,7 +35,7 @@ Tumechagua kanuni mbili za kipedagogia wakati wa kuunda mtaala huu: kuhakikisha 
 
 Kwa kuhakikisha kuwa maudhui yanalingana na miradi, mchakato unakuwa wa kuvutia zaidi kwa wanafunzi na uhifadhi wa dhana utaongezeka. Aidha, jaribio la hatari ndogo kabla ya darasa linaweka nia ya mwanafunzi kuelekea kujifunza mada, wakati jaribio la pili baada ya darasa linahakikisha uhifadhi zaidi. Mtaala huu uliundwa kuwa rahisi na wa kufurahisha na unaweza kuchukuliwa kwa ukamilifu au kwa sehemu. Miradi huanza kidogo na kuwa ngumu zaidi mwishoni mwa mzunguko wa wiki 12.
 
-> **Maelezo kuhusu majaribio**: Majaribio yote yamejumuishwa [katika programu hii](https://red-field-0a6ddfd03.1.azurestaticapps.net/), kwa jumla ya majaribio 50 yenye maswali matatu kila moja. Yameunganishwa kutoka ndani ya masomo lakini programu ya jaribio inaweza kuendeshwa kwa ndani; fuata maelekezo katika folda ya `etc/quiz-app`.
+> **Maelezo kuhusu majaribio**: Majaribio yote yamejumuishwa [katika programu hii](https://ff-quizzes.netlify.app/en/ai/), kwa jumla ya majaribio 50 yenye maswali matatu kila moja. Yameunganishwa kutoka ndani ya masomo lakini programu ya jaribio inaweza kuendeshwa kwa ndani; fuata maelekezo katika folda ya `etc/quiz-app`.
 
 ## Ufikiaji wa nje ya mtandao
 

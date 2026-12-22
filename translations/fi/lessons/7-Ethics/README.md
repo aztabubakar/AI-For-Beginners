@@ -2,7 +2,7 @@
 
 Olet melkein suorittanut tämän kurssin, ja toivon, että tähän mennessä näet selvästi, että tekoäly perustuu useisiin muodollisiin matemaattisiin menetelmiin, jotka mahdollistavat suhteiden löytämisen datasta ja mallien kouluttamisen jäljittelemään joitakin ihmisen käyttäytymisen piirteitä. Tässä historian vaiheessa pidämme tekoälyä erittäin voimakkaana työkaluna, joka auttaa meitä löytämään kaavoja datasta ja soveltamaan niitä uusien ongelmien ratkaisemiseen.
 
-## [Pre-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Pre-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Tieteiskirjallisuudessa näemme kuitenkin usein tarinoita, joissa tekoäly muodostaa uhkan ihmiskunnalle. Yleensä nämä tarinat keskittyvät jonkinlaiseen tekoälyn kapinaan, jossa tekoäly päättää vastustaa ihmisiä. Tämä viittaa siihen, että tekoälyllä olisi tunteita tai kyky tehdä päätöksiä, joita sen kehittäjät eivät ole ennakoineet.
 
@@ -37,7 +37,7 @@ Lisätietoja tekoälyn etiikasta löydät [tästä oppitunnista](https://github.
 
 Suorita tämä [Learn Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) oppiaksesi lisää vastuullisesta tekoälystä.
 
-## [Post-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

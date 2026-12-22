@@ -2,7 +2,7 @@
 
 You don almost finish dis course, and I dey hope say by now you don sabi well well say AI na somtin wey base on plenty formal mathematical methods wey fit help us find relationship for data and train models to dey do some kain tins wey human beings dey do. For dis time wey we dey so, we dey see AI as one strong tool wey fit help us see pattern for data, and use dat pattern solve new problems.
 
-## [Pre-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Pre-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 But for science fiction, we dey always see stories wey talk say AI fit be danger to human beings. Most times, dem dey talk say AI go rebel, like say AI wan fight human beings. Dis kain story dey make am look like say AI get emotion or say e fit make decision wey e developers no plan for.
 
@@ -42,7 +42,7 @@ If you wan sabi more about AI Ethics, check [dis lesson](https://github.com/micr
 
 Follow dis [Learn Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) to learn more about responsible AI.
 
-## [Post-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

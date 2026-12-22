@@ -26,7 +26,7 @@
 
 3. Редактирайте [файла index.js за преводи](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) на приложението за тестове, за да добавите вашия език.
 
-4. Накрая, редактирайте ВСИЧКИ връзки към тестовете във вашите преведени README.md файлове, за да сочат директно към вашия преведен тест: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 става https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Накрая, редактирайте ВСИЧКИ връзки към тестовете във вашите преведени README.md файлове, за да сочат директно към вашия преведен тест: https://ff-quizzes.netlify.app/en/ai/quiz/1 става https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **БЛАГОДАРИМ ВИ**
 

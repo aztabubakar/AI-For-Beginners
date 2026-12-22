@@ -2,7 +2,7 @@
 
 你已經快完成這門課程了，希望到目前為止，你已清楚了解人工智慧是基於一系列正式的數學方法，這些方法能幫助我們在資料中找到關聯性，並訓練模型以模仿某些人類行為。在這個歷史時刻，我們認為人工智慧是一個非常強大的工具，可以從資料中提取模式，並應用這些模式來解決新的問題。
 
-## [課前測驗](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [課前測驗](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 然而，在科幻作品中，我們經常看到人工智慧對人類構成威脅的故事。通常這些故事圍繞某種人工智慧的反叛展開，當人工智慧決定與人類對抗時，這暗示人工智慧擁有某種情感或能做出開發者未預見的決策。
 
@@ -37,7 +37,7 @@
 
 參加這個[學習路徑](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste)，以了解更多有關負責任人工智慧的內容。
 
-## [課後測驗](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [課後測驗](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **免責聲明**：  
 本文件使用 AI 翻譯服務 [Co-op Translator](https://github.com/Azure/co-op-translator) 進行翻譯。我們致力於提供準確的翻譯，但請注意，自動翻譯可能包含錯誤或不準確之處。應以原文文件作為權威來源。對於關鍵資訊，建議尋求專業人工翻譯。我們對因使用此翻譯而引起的任何誤解或錯誤解釋概不負責。

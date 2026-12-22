@@ -11,7 +11,7 @@ CO_OP_TRANSLATOR_METADATA:
 
 You’re almost at the end of this course, and by now, I hope it’s clear that AI is built on a foundation of formal mathematical methods that help us identify patterns in data and train models to mimic certain aspects of human behavior. At this point in time, AI is considered a powerful tool for extracting patterns from data and applying them to solve new challenges.
 
-## [Pre-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Pre-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 In science fiction, however, AI is often portrayed as a threat to humanity. These stories typically revolve around scenarios where AI rebels against humans, suggesting that AI possesses emotions or can make decisions beyond what its creators intended.
 
@@ -46,7 +46,7 @@ For more information on AI Ethics, check out [this lesson](https://github.com/mi
 
 Explore this [Learn Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) to deepen your understanding of responsible AI.
 
-## [Post-lecture quiz](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

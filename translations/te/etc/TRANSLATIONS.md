@@ -26,7 +26,7 @@ README లాగా, దయచేసి అసైన్‌మెంట్లన�
 
 3. క్విజ్-యాప్ యొక్క [translations index.js ఫైల్](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) ను సవరించి మీ భాషను చేర్చండి.
 
-4. చివరగా, మీ అనువదించిన README.md ఫైళ్లలోని అన్ని క్విజ్ లింకులను నేరుగా మీ అనువదించిన క్విజ్‌కు సూచించేలా మార్చండి: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 నుండి https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. చివరగా, మీ అనువదించిన README.md ఫైళ్లలోని అన్ని క్విజ్ లింకులను నేరుగా మీ అనువదించిన క్విజ్‌కు సూచించేలా మార్చండి: https://ff-quizzes.netlify.app/en/ai/quiz/1 నుండి https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **ధన్యవాదాలు**
 

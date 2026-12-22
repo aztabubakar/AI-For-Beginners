@@ -26,7 +26,7 @@ Just like README, abeg translate di assignments too.
 
 3. Edit di quiz-app's [translations index.js file](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) to add your language.
 
-4. Last last, edit ALL di quiz links wey dey your translated README.md files so dem go point directly to your translated quiz: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 go turn https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Last last, edit ALL di quiz links wey dey your translated README.md files so dem go point directly to your translated quiz: https://ff-quizzes.netlify.app/en/ai/quiz/1 go turn https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **THANK YOU**
 

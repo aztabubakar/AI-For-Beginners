@@ -35,7 +35,7 @@ Selle õppekava loomisel oleme valinud kaks pedagoogilist põhimõtet: tagada, e
 
 Tagades, et sisu on seotud projektidega, muutub protsess õpilaste jaoks kaasahaaravamaks ja kontseptsioonide meeldejätmine paraneb. Lisaks seab madala panusega viktoriin enne tundi õpilase fookuse teema õppimisele, samas kui teine viktoriin pärast tundi tagab edasise kinnistumise. See õppekava on loodud paindlikuks ja lõbusaks ning seda saab läbida tervikuna või osaliselt. Projektid algavad väikestest ja muutuvad 12-nädalase tsükli lõpuks järjest keerukamaks.
 
-> **Märkus viktoriinide kohta**: Kõik viktoriinid on saadaval [selles rakenduses](https://red-field-0a6ddfd03.1.azurestaticapps.net/), kokku 50 viktoriini, millest igaüks sisaldab kolme küsimust. Need on seotud õppetundidega, kuid viktoriinirakendust saab käivitada ka lokaalselt; järgige juhiseid kaustas `etc/quiz-app`.
+> **Märkus viktoriinide kohta**: Kõik viktoriinid on saadaval [selles rakenduses](https://ff-quizzes.netlify.app/en/ai/), kokku 50 viktoriini, millest igaüks sisaldab kolme küsimust. Need on seotud õppetundidega, kuid viktoriinirakendust saab käivitada ka lokaalselt; järgige juhiseid kaustas `etc/quiz-app`.
 
 ## Võimalus kasutada võrguühenduseta
 
