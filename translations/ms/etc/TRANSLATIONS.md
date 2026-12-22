@@ -26,7 +26,7 @@ Sama seperti README, sila terjemahkan tugasan juga.
 
 3. Edit fail [translations index.js aplikasi kuiz](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) untuk menambah bahasa anda.
 
-4. Akhir sekali, edit SEMUA pautan kuiz dalam fail README.md yang telah diterjemahkan untuk menunjuk terus ke kuiz yang telah diterjemahkan: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 menjadi https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Akhir sekali, edit SEMUA pautan kuiz dalam fail README.md yang telah diterjemahkan untuk menunjuk terus ke kuiz yang telah diterjemahkan: https://ff-quizzes.netlify.app/en/ai/quiz/1 menjadi https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **TERIMA KASIH**
 

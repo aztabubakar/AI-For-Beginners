@@ -26,7 +26,7 @@ A README fájlokhoz hasonlóan kérjük, fordítsd le a feladatokat is.
 
 3. Szerkeszd a quiz-app [translations index.js fájlját](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js), hogy hozzáadd a nyelvedet.
 
-4. Végül szerkeszd az ÖSSZES kvíz linket a lefordított README.md fájljaidban, hogy közvetlenül a lefordított kvízre mutassanak: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 helyett https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Végül szerkeszd az ÖSSZES kvíz linket a lefordított README.md fájljaidban, hogy közvetlenül a lefordított kvízre mutassanak: https://ff-quizzes.netlify.app/en/ai/quiz/1 helyett https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **KÖSZÖNJÜK**
 

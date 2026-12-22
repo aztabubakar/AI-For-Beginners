@@ -2,7 +2,7 @@
 
 Tento kurz máte takmer dokončený a dúfam, že teraz už jasne vidíte, že AI je založená na množstve formálnych matematických metód, ktoré nám umožňujú nachádzať vzťahy v dátach a trénovať modely na replikáciu niektorých aspektov ľudského správania. V tomto bode histórie považujeme AI za veľmi mocný nástroj na extrakciu vzorcov z dát a ich aplikáciu na riešenie nových problémov.
 
-## [Kvíz pred prednáškou](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Kvíz pred prednáškou](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Avšak v sci-fi často vidíme príbehy, kde AI predstavuje hrozbu pre ľudstvo. Zvyčajne sú tieto príbehy zamerané na nejaký druh vzbury AI, keď sa AI rozhodne postaviť proti ľuďom. To naznačuje, že AI má nejaké emócie alebo dokáže robiť rozhodnutia, ktoré jej vývojári nepredvídali.
 
@@ -37,7 +37,7 @@ Pre viac informácií o etike AI navštívte [túto lekciu](https://github.com/m
 
 Absolvujte tento [učebný plán](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste), aby ste sa dozvedeli viac o zodpovednej AI.
 
-## [Kvíz po prednáške](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Kvíz po prednáške](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **Upozornenie**:  
 Tento dokument bol preložený pomocou služby AI prekladu [Co-op Translator](https://github.com/Azure/co-op-translator). Aj keď sa snažíme o presnosť, prosím, berte na vedomie, že automatizované preklady môžu obsahovať chyby alebo nepresnosti. Pôvodný dokument v jeho rodnom jazyku by mal byť považovaný za autoritatívny zdroj. Pre kritické informácie sa odporúča profesionálny ľudský preklad. Nie sme zodpovední za žiadne nedorozumenia alebo nesprávne interpretácie vyplývajúce z použitia tohto prekladu.

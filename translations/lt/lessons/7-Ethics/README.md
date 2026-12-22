@@ -2,7 +2,7 @@
 
 Jūs beveik baigėte šį kursą, ir tikiuosi, kad dabar aiškiai matote, jog dirbtinis intelektas (DI) yra pagrįstas daugybe formalių matematinių metodų, leidžiančių mums rasti ryšius duomenyse ir mokyti modelius atkartoti tam tikrus žmogaus elgesio aspektus. Šiuo istorijos momentu DI laikomas labai galingu įrankiu, padedančiu išgauti duomenų šablonus ir pritaikyti juos naujų problemų sprendimui.
 
-## [Prieš paskaitą vykdomas testas](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Prieš paskaitą vykdomas testas](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Tačiau mokslinėje fantastikoje dažnai matome istorijas, kuriose DI kelia pavojų žmonijai. Paprastai tokios istorijos sukasi apie tam tikrą DI maištą, kai DI nusprendžia priešintis žmonėms. Tai reiškia, kad DI turi tam tikras emocijas arba gali priimti sprendimus, kurių kūrėjai nenumatė.
 
@@ -37,7 +37,7 @@ Daugiau informacijos apie DI etiką rasite [šiame pamokoje](https://github.com/
 
 Pasinaudokite šiuo [mokymosi keliu](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste), kad sužinotumėte daugiau apie atsakingą DI.
 
-## [Po paskaitos vykdomas testas](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Po paskaitos vykdomas testas](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

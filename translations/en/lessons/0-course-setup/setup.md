@@ -44,7 +44,7 @@ We followed two key pedagogical principles while designing this curriculum: ensu
 
 By aligning the content with projects, the learning process becomes more engaging for students, and concept retention is improved. Additionally, a low-stakes quiz before class helps set the student's focus on the topic, while a second quiz after class reinforces retention. This curriculum is designed to be flexible and enjoyable, and it can be completed in full or in part. The projects start small and gradually increase in complexity over the 12-week cycle.
 
-> **A note about quizzes**: All quizzes are available [in this app](https://red-field-0a6ddfd03.1.azurestaticapps.net/), with a total of 50 quizzes, each containing three questions. They are linked within the lessons, but the quiz app can also be run locally; follow the instructions in the `etc/quiz-app` folder.
+> **A note about quizzes**: All quizzes are available [in this app](https://ff-quizzes.netlify.app/en/ai/), with a total of 50 quizzes, each containing three questions. They are linked within the lessons, but the quiz app can also be run locally; follow the instructions in the `etc/quiz-app` folder.
 
 ## Offline access
 

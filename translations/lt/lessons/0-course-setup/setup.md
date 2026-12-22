@@ -35,7 +35,7 @@ Kurdami šią mokymo programą pasirinkome du pedagoginius principus: užtikrint
 
 Užtikrinant, kad turinys atitiktų projektus, procesas tampa įdomesnis studentams, o sąvokų įsisavinimas sustiprėja. Be to, mažos svarbos testas prieš pamoką nukreipia studento dėmesį į temos mokymąsi, o antrasis testas po pamokos užtikrina dar didesnį įsisavinimą. Ši mokymo programa buvo sukurta taip, kad būtų lanksti ir įdomi, ir ją galima naudoti visą arba dalimis. Projektai prasideda nuo paprastų ir tampa vis sudėtingesni per 12 savaičių ciklą.
 
-> **Pastaba apie testus**: Visi testai yra [šiame programėlėje](https://red-field-0a6ddfd03.1.azurestaticapps.net/), iš viso 50 testų, kuriuose yra po tris klausimus. Jie yra susieti su pamokomis, tačiau testų programėlę galima paleisti lokaliai; sekite instrukcijas `etc/quiz-app` aplanke.
+> **Pastaba apie testus**: Visi testai yra [šiame programėlėje](https://ff-quizzes.netlify.app/en/ai/), iš viso 50 testų, kuriuose yra po tris klausimus. Jie yra susieti su pamokomis, tačiau testų programėlę galima paleisti lokaliai; sekite instrukcijas `etc/quiz-app` aplanke.
 
 ## Prieiga neprisijungus
 

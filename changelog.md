@@ -2,6 +2,10 @@
 
 This file records notable changes to the English course content, newest first. Translations are completed automatically by [Microsoft Co-op Translator](https://github.com/Azure/co-op-translator), so they are not listed here. When a change is one that learners will notice, add a line under the newest date. [AGENTS.md](./AGENTS.md) explains the rules for changes.
 
+## December 22, 2026
+
+- **Quiz and CartPole repairs.** The local [quiz app](./etc/quiz-app/README.md) now scores Spanish answers correctly, hides the question after a quiz is finished, and shows the not-found message when a quiz id is missing for the selected language. The [TensorFlow CartPole notebook](./lessons/6-Other/22-DeepRL/CartPole-RL-TF.ipynb) shows Matplotlib frames instead of opening a window, because a CartPole window can crash after TensorFlow is imported. Translated setup and ethics pages now point at the working quiz site.
+
 ## December 12, 2026
 
 - **PyTorch Lightning introduction.** The [frameworks lesson](./lessons/3-NeuralNetworks/05-Frameworks/README.md) now links to a hands-on MNIST notebook comparing a manual PyTorch training loop with Lightning, including validation curves, testing and checkpoint restoration. Based on @pravin-python's contribution.

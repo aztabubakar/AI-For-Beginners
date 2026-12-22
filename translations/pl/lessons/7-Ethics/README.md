@@ -2,7 +2,7 @@
 
 Jesteś już prawie na końcu tego kursu i mam nadzieję, że teraz wyraźnie widzisz, że sztuczna inteligencja opiera się na szeregu formalnych metod matematycznych, które pozwalają nam znajdować zależności w danych i trenować modele, aby odtwarzały pewne aspekty ludzkiego zachowania. W obecnym momencie historii uważamy AI za bardzo potężne narzędzie do wydobywania wzorców z danych i stosowania tych wzorców do rozwiązywania nowych problemów.
 
-## [Quiz przed wykładem](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Quiz przed wykładem](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Jednak w literaturze science fiction często spotykamy się z historiami, w których AI stanowi zagrożenie dla ludzkości. Zazwyczaj te historie koncentrują się wokół jakiegoś rodzaju buntu AI, kiedy to AI decyduje się przeciwstawić ludziom. To sugeruje, że AI posiada pewne emocje lub może podejmować decyzje nieprzewidziane przez swoich twórców.
 
@@ -37,7 +37,7 @@ Więcej informacji na temat etyki AI znajdziesz w [tej lekcji](https://github.co
 
 Weź udział w [ścieżce nauki](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste), aby dowiedzieć się więcej o odpowiedzialnej sztucznej inteligencji.
 
-## [Quiz po wykładzie](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Quiz po wykładzie](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **Zastrzeżenie**:  
 Ten dokument został przetłumaczony za pomocą usługi tłumaczenia AI [Co-op Translator](https://github.com/Azure/co-op-translator). Chociaż dokładamy wszelkich starań, aby tłumaczenie było precyzyjne, prosimy pamiętać, że automatyczne tłumaczenia mogą zawierać błędy lub nieścisłości. Oryginalny dokument w jego rodzimym języku powinien być uznawany za wiarygodne źródło. W przypadku informacji o kluczowym znaczeniu zaleca się skorzystanie z profesjonalnego tłumaczenia przez człowieka. Nie ponosimy odpowiedzialności za jakiekolwiek nieporozumienia lub błędne interpretacje wynikające z użycia tego tłumaczenia.

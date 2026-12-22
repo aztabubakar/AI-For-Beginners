@@ -35,7 +35,7 @@ Podczas tworzenia tego programu nauczania wybraliśmy dwa główne założenia p
 
 Zapewniając, że treści są powiązane z projektami, proces staje się bardziej angażujący dla studentów, a przyswajanie koncepcji zostaje wzmocnione. Dodatkowo, quiz o niskim poziomie trudności przed zajęciami ukierunkowuje uwagę studenta na naukę danego tematu, a drugi quiz po zajęciach zapewnia dalsze utrwalenie wiedzy. Ten program nauczania został zaprojektowany tak, aby był elastyczny i przyjemny, i można go realizować w całości lub częściowo. Projekty zaczynają się od prostych i stają się coraz bardziej złożone pod koniec 12-tygodniowego cyklu.
 
-> **Uwaga dotycząca quizów**: Wszystkie quizy znajdują się [w tej aplikacji](https://red-field-0a6ddfd03.1.azurestaticapps.net/), łącznie 50 quizów po trzy pytania każdy. Są one powiązane z lekcjami, ale aplikację quizową można uruchomić lokalnie; postępuj zgodnie z instrukcjami w folderze `etc/quiz-app`.
+> **Uwaga dotycząca quizów**: Wszystkie quizy znajdują się [w tej aplikacji](https://ff-quizzes.netlify.app/en/ai/), łącznie 50 quizów po trzy pytania każdy. Są one powiązane z lekcjami, ale aplikację quizową można uruchomić lokalnie; postępuj zgodnie z instrukcjami w folderze `etc/quiz-app`.
 
 ## Dostęp offline
 

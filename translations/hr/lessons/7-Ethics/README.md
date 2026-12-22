@@ -2,7 +2,7 @@
 
 Skoro ste završili ovaj tečaj i nadam se da sada jasno vidite da se umjetna inteligencija temelji na nizu formalnih matematičkih metoda koje nam omogućuju pronalaženje odnosa u podacima i treniranje modela za repliciranje nekih aspekata ljudskog ponašanja. U ovom trenutku povijesti smatramo umjetnu inteligenciju vrlo moćnim alatom za izdvajanje uzoraka iz podataka i primjenu tih uzoraka za rješavanje novih problema.
 
-## [Kviz prije predavanja](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Kviz prije predavanja](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Međutim, u znanstvenoj fantastici često vidimo priče u kojima umjetna inteligencija predstavlja opasnost za čovječanstvo. Obično su te priče usredotočene na neku vrstu pobune umjetne inteligencije, kada AI odluči suprotstaviti se ljudima. To implicira da AI ima neku vrstu emocija ili može donositi odluke koje njezini programeri nisu predvidjeli.
 
@@ -37,7 +37,7 @@ Za više informacija o etici umjetne inteligencije, posjetite [ovu lekciju](http
 
 Prođite kroz ovaj [Put učenja](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) kako biste saznali više o odgovornoj umjetnoj inteligenciji.
 
-## [Kviz nakon predavanja](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Kviz nakon predavanja](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **Odricanje od odgovornosti**:  
 Ovaj dokument je preveden pomoću AI usluge za prevođenje [Co-op Translator](https://github.com/Azure/co-op-translator). Iako nastojimo osigurati točnost, imajte na umu da automatski prijevodi mogu sadržavati pogreške ili netočnosti. Izvorni dokument na izvornom jeziku treba smatrati autoritativnim izvorom. Za kritične informacije preporučuje se profesionalni prijevod od strane čovjeka. Ne preuzimamo odgovornost za nesporazume ili pogrešna tumačenja koja mogu proizaći iz korištenja ovog prijevoda.

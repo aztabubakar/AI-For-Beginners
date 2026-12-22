@@ -2,7 +2,7 @@
 
 Du er næsten færdig med dette kursus, og jeg håber, at du nu tydeligt kan se, at AI er baseret på en række formelle matematiske metoder, der gør det muligt for os at finde sammenhænge i data og træne modeller til at efterligne nogle aspekter af menneskelig adfærd. På dette tidspunkt i historien betragter vi AI som et meget kraftfuldt værktøj til at udtrække mønstre fra data og anvende disse mønstre til at løse nye problemer.
 
-## [Quiz før forelæsning](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Quiz før forelæsning](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Men i science fiction ser vi ofte historier, hvor AI udgør en fare for menneskeheden. Disse historier handler som regel om en form for AI-oprør, hvor AI beslutter sig for at konfrontere mennesker. Dette antyder, at AI har en form for følelser eller kan træffe beslutninger, som udviklerne ikke havde forudset.
 
@@ -37,7 +37,7 @@ For mere information om AI-etik, besøg venligst [denne lektion](https://github.
 
 Tag denne [Learn Path](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) for at lære mere om ansvarlig AI.
 
-## [Quiz efter forelæsning](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Quiz efter forelæsning](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

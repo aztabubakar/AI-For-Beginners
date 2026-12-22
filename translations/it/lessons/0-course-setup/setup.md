@@ -35,7 +35,7 @@ Abbiamo scelto due principi pedagogici nella costruzione di questo curriculum: g
 
 Garantendo che i contenuti siano allineati ai progetti, il processo diventa più coinvolgente per gli studenti e la comprensione dei concetti viene rafforzata. Inoltre, un quiz a basso impatto prima della lezione orienta lo studente verso l'apprendimento di un argomento, mentre un secondo quiz dopo la lezione garantisce una maggiore ritenzione. Questo curriculum è stato progettato per essere flessibile e divertente e può essere seguito interamente o in parte. I progetti iniziano in modo semplice e diventano progressivamente più complessi entro la fine del ciclo di 12 settimane.
 
-> **Una nota sui quiz**: Tutti i quiz sono contenuti [in questa app](https://red-field-0a6ddfd03.1.azurestaticapps.net/), per un totale di 50 quiz di tre domande ciascuno. Sono collegati all'interno delle lezioni, ma l'app dei quiz può essere eseguita localmente; segui le istruzioni nella cartella `etc/quiz-app`.
+> **Una nota sui quiz**: Tutti i quiz sono contenuti [in questa app](https://ff-quizzes.netlify.app/en/ai/), per un totale di 50 quiz di tre domande ciascuno. Sono collegati all'interno delle lezioni, ma l'app dei quiz può essere eseguita localmente; segui le istruzioni nella cartella `etc/quiz-app`.
 
 ## Accesso offline
 

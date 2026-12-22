@@ -26,7 +26,7 @@ Sawa na README, tafadhali tafsiri pia kazi.
 
 3. Hariri [faili ya index.js ya tafsiri za programu ya maswali ya majaribio](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) ili kuongeza lugha yako.
 
-4. Hatimaye, hariri VIUNGO VYOTE vya maswali ya majaribio katika faili zako za README.md zilizotafsiriwa ili kuelekeza moja kwa moja kwenye jaribio lako lililotafsiriwa: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 inakuwa https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Hatimaye, hariri VIUNGO VYOTE vya maswali ya majaribio katika faili zako za README.md zilizotafsiriwa ili kuelekeza moja kwa moja kwenye jaribio lako lililotafsiriwa: https://ff-quizzes.netlify.app/en/ai/quiz/1 inakuwa https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **ASANTE**
 

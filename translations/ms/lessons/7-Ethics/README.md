@@ -2,7 +2,7 @@
 
 Anda hampir menyelesaikan kursus ini, dan saya berharap pada tahap ini anda sudah jelas bahawa AI berdasarkan beberapa kaedah matematik formal yang membolehkan kita mencari hubungan dalam data dan melatih model untuk meniru beberapa aspek tingkah laku manusia. Pada masa ini dalam sejarah, kita menganggap AI sebagai alat yang sangat berkuasa untuk mengekstrak corak daripada data, dan menerapkan corak tersebut untuk menyelesaikan masalah baharu.
 
-## [Kuiz pra-kuliah](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Kuiz pra-kuliah](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Namun, dalam fiksyen sains, kita sering melihat cerita di mana AI menjadi ancaman kepada manusia. Biasanya cerita-cerita ini berpusat pada semacam pemberontakan AI, apabila AI memutuskan untuk menentang manusia. Ini menunjukkan bahawa AI mempunyai semacam emosi atau boleh membuat keputusan yang tidak dijangka oleh pembangunnya.
 
@@ -37,7 +37,7 @@ Untuk maklumat lanjut tentang Etika AI, sila lawati [pelajaran ini](https://gith
 
 Ambil [Laluan Pembelajaran](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste) ini untuk mengetahui lebih lanjut tentang AI bertanggungjawab.
 
-## [Kuiz pasca-kuliah](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Kuiz pasca-kuliah](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 ---
 

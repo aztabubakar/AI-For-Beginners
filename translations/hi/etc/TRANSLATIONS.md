@@ -26,7 +26,7 @@ README की तरह, कृपया असाइनमेंट का भ�
 
 3. क्विज़-ऐप के [translations index.js फ़ाइल](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) को संपादित करें और अपनी भाषा जोड़ें।
 
-4. अंत में, अपने अनुवादित README.md फ़ाइलों में सभी क्विज़ लिंक को सीधे आपके अनुवादित क्विज़ की ओर इंगित करने के लिए संपादित करें: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 को बदलें https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id में।
+4. अंत में, अपने अनुवादित README.md फ़ाइलों में सभी क्विज़ लिंक को सीधे आपके अनुवादित क्विज़ की ओर इंगित करने के लिए संपादित करें: https://ff-quizzes.netlify.app/en/ai/quiz/1 को बदलें https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id में।
 
 **धन्यवाद**
 

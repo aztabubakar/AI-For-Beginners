@@ -35,7 +35,7 @@ We choose two teaching principles when we dey build dis curriculum: make sure sa
 
 As we make sure say di content align wit projects, e go make di process dey more interesting for students and e go help dem remember di concepts well. Plus, small quiz before class go set di student mind to learn di topic, and another quiz after class go help dem remember am more. Dis curriculum dey flexible and fun, and you fit take am complete or small small. Di projects dey start small and e go dey more complex as di 12-week cycle dey go.
 
-> **About quizzes**: All di quizzes dey [for dis app](https://red-field-0a6ddfd03.1.azurestaticapps.net/), e get 50 quizzes wey get three questions each. Dem dey linked from di lessons but you fit run di quiz app locally; follow di instructions for di `etc/quiz-app` folder.
+> **About quizzes**: All di quizzes dey [for dis app](https://ff-quizzes.netlify.app/en/ai/), e get 50 quizzes wey get three questions each. Dem dey linked from di lessons but you fit run di quiz app locally; follow di instructions for di `etc/quiz-app` folder.
 
 ## Offline Access
 

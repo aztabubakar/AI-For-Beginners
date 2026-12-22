@@ -26,7 +26,7 @@ Precis som README-filer, vänligen översätt även uppgifterna.
 
 3. Redigera frågesport-appens [translations index.js-fil](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) för att lägga till ditt språk.
 
-4. Slutligen, redigera ALLA frågesportlänkar i dina översatta README.md-filer så att de pekar direkt till din översatta frågesport: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 blir https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Slutligen, redigera ALLA frågesportlänkar i dina översatta README.md-filer så att de pekar direkt till din översatta frågesport: https://ff-quizzes.netlify.app/en/ai/quiz/1 blir https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **TACK**
 

@@ -35,7 +35,7 @@ Pri oblikovanju tega učnega načrta smo izbrali dve pedagoški načeli: zagotov
 
 Z zagotavljanjem, da se vsebina ujema s projekti, je proces bolj privlačen za študente, hkrati pa se poveča zadrževanje konceptov. Poleg tega nizko-stresni kviz pred predavanjem usmeri pozornost študenta na učenje teme, medtem ko drugi kviz po predavanju zagotavlja nadaljnje zadrževanje. Ta učni načrt je bil zasnovan tako, da je prilagodljiv in zabaven ter ga je mogoče opraviti v celoti ali delno. Projekti se začnejo majhni in postajajo vse bolj kompleksni do konca 12-tedenskega cikla.
 
-> **Opomba o kvizih**: Vsi kvizi so vsebovani [v tej aplikaciji](https://red-field-0a6ddfd03.1.azurestaticapps.net/), skupaj 50 kvizov s po tremi vprašanji. Povezani so znotraj lekcij, vendar se aplikacija za kvize lahko zažene lokalno; sledite navodilom v mapi `etc/quiz-app`.
+> **Opomba o kvizih**: Vsi kvizi so vsebovani [v tej aplikaciji](https://ff-quizzes.netlify.app/en/ai/), skupaj 50 kvizov s po tremi vprašanji. Povezani so znotraj lekcij, vendar se aplikacija za kvize lahko zažene lokalno; sledite navodilom v mapi `etc/quiz-app`.
 
 ## Dostop brez povezave
 

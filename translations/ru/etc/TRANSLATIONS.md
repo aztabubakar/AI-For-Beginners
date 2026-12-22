@@ -26,7 +26,7 @@
 
 3. Отредактируйте [файл index.js переводов](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) приложения викторин, чтобы добавить ваш язык.
 
-4. Наконец, отредактируйте ВСЕ ссылки на викторины в ваших переведенных файлах README.md, чтобы они указывали непосредственно на вашу переведенную викторину: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 становится https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Наконец, отредактируйте ВСЕ ссылки на викторины в ваших переведенных файлах README.md, чтобы они указывали непосредственно на вашу переведенную викторину: https://ff-quizzes.netlify.app/en/ai/quiz/1 становится https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **СПАСИБО**
 

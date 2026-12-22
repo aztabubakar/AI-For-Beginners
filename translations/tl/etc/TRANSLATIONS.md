@@ -26,7 +26,7 @@ Katulad ng sa README, pakisalin din ang mga takdang-aralin.
 
 3. I-edit ang [translations index.js file](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) ng quiz-app upang idagdag ang iyong wika.
 
-4. Panghuli, i-edit ang LAHAT ng mga link ng pagsusulit sa iyong isinaling README.md files upang direktang ituro sa iyong isinaling pagsusulit: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 ay magiging https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Panghuli, i-edit ang LAHAT ng mga link ng pagsusulit sa iyong isinaling README.md files upang direktang ituro sa iyong isinaling pagsusulit: https://ff-quizzes.netlify.app/en/ai/quiz/1 ay magiging https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **SALAMAT**
 

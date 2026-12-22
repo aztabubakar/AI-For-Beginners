@@ -26,7 +26,7 @@ Similar cu fișierele README, vă rugăm să traduceți și temele.
 
 3. Editați [fișierul index.js al traducerilor](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) al aplicației de chestionare pentru a adăuga limba dvs.
 
-4. În cele din urmă, editați TOATE linkurile către chestionare din fișierele README.md traduse pentru a indica direct către chestionarul tradus: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 devine https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. În cele din urmă, editați TOATE linkurile către chestionare din fișierele README.md traduse pentru a indica direct către chestionarul tradus: https://ff-quizzes.netlify.app/en/ai/quiz/1 devine https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **VĂ MULȚUMIM**
 

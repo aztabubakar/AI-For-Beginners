@@ -35,7 +35,7 @@ Am ales două principii pedagogice în construirea acestui curriculum: asigurare
 
 Prin asigurarea că conținutul se aliniază cu proiectele, procesul devine mai captivant pentru studenți, iar reținerea conceptelor va fi îmbunătățită. În plus, un quiz cu miză redusă înainte de o clasă setează intenția studentului spre învățarea unui subiect, în timp ce un al doilea quiz după clasă asigură o reținere suplimentară. Acest curriculum a fost conceput să fie flexibil și distractiv și poate fi urmat în întregime sau parțial. Proiectele încep mici și devin din ce în ce mai complexe până la sfârșitul ciclului de 12 săptămâni.
 
-> **O notă despre quiz-uri**: Toate quiz-urile sunt conținute [în această aplicație](https://red-field-0a6ddfd03.1.azurestaticapps.net/), pentru un total de 50 de quiz-uri, fiecare cu trei întrebări. Ele sunt legate din cadrul lecțiilor, dar aplicația de quiz poate fi rulată local; urmează instrucțiunile din folderul `etc/quiz-app`.
+> **O notă despre quiz-uri**: Toate quiz-urile sunt conținute [în această aplicație](https://ff-quizzes.netlify.app/en/ai/), pentru un total de 50 de quiz-uri, fiecare cu trei întrebări. Ele sunt legate din cadrul lecțiilor, dar aplicația de quiz poate fi rulată local; urmează instrucțiunile din folderul `etc/quiz-app`.
 
 ## Acces offline
 

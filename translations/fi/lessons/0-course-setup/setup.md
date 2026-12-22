@@ -35,7 +35,7 @@ Olemme valinneet kaksi pedagogista periaatetta tämän opintosuunnitelman rakent
 
 Varmistamalla, että sisältö liittyy projekteihin, prosessi on opiskelijoille kiinnostavampi ja käsitteiden omaksuminen paranee. Lisäksi matalan kynnyksen kysely ennen oppituntia suuntaa opiskelijan huomion aiheen oppimiseen, kun taas toinen kysely oppitunnin jälkeen varmistaa paremman omaksumisen. Tämä opintosuunnitelma on suunniteltu joustavaksi ja hauskaksi, ja sen voi suorittaa kokonaan tai osittain. Projektit alkavat pienistä ja muuttuvat yhä monimutkaisemmiksi 12 viikon jakson loppuun mennessä.
 
-> **Huomio kyselyistä**: Kaikki kyselyt löytyvät [tästä sovelluksesta](https://red-field-0a6ddfd03.1.azurestaticapps.net/), yhteensä 50 kyselyä, joissa on kolme kysymystä kussakin. Ne on linkitetty oppituntien sisällä, mutta kyselysovelluksen voi ajaa paikallisesti; seuraa ohjeita `etc/quiz-app`-kansiossa.
+> **Huomio kyselyistä**: Kaikki kyselyt löytyvät [tästä sovelluksesta](https://ff-quizzes.netlify.app/en/ai/), yhteensä 50 kyselyä, joissa on kolme kysymystä kussakin. Ne on linkitetty oppituntien sisällä, mutta kyselysovelluksen voi ajaa paikallisesti; seuraa ohjeita `etc/quiz-app`-kansiossa.
 
 ## Offline-käyttö
 

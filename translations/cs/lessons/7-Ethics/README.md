@@ -2,7 +2,7 @@
 
 Tento kurz máte téměř za sebou a doufám, že nyní jasně vidíte, že AI je založena na řadě formálních matematických metod, které nám umožňují nacházet vztahy v datech a trénovat modely, aby napodobovaly některé aspekty lidského chování. V této fázi historie považujeme AI za velmi mocný nástroj pro extrakci vzorců z dat a jejich aplikaci na řešení nových problémů.
 
-## [Kvíz před přednáškou](https://white-water-09ec41f0f.azurestaticapps.net/quiz/5/)
+## [Kvíz před přednáškou](https://ff-quizzes.netlify.app/en/ai/quiz/47/)
 
 Nicméně ve vědeckofantastických příbězích často vidíme scénáře, kde AI představuje hrozbu pro lidstvo. Tyto příběhy se obvykle točí kolem nějaké formy vzpoury AI, kdy se AI rozhodne postavit proti lidem. To naznačuje, že AI má nějaké emoce nebo dokáže činit rozhodnutí, která její vývojáři nepředpokládali.
 
@@ -37,7 +37,7 @@ Pro více informací o etice AI navštivte [tuto lekci](https://github.com/micro
 
 Abyste se dozvěděli více o odpovědné AI, projděte si tento [výukový program](https://docs.microsoft.com/learn/modules/responsible-ai-principles/?WT.mc_id=academic-77998-cacaste).
 
-## [Kvíz po přednášce](https://white-water-09ec41f0f.azurestaticapps.net/quiz/6/)
+## [Kvíz po přednášce](https://ff-quizzes.netlify.app/en/ai/quiz/48/)
 
 **Prohlášení:**  
 Tento dokument byl přeložen pomocí služby pro automatický překlad [Co-op Translator](https://github.com/Azure/co-op-translator). Ačkoli se snažíme o přesnost, mějte prosím na paměti, že automatické překlady mohou obsahovat chyby nebo nepřesnosti. Původní dokument v jeho původním jazyce by měl být považován za autoritativní zdroj. Pro důležité informace se doporučuje profesionální lidský překlad. Neodpovídáme za žádná nedorozumění nebo nesprávné interpretace vyplývající z použití tohoto překladu.

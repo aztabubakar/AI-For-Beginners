@@ -35,7 +35,7 @@ Odabrali smo dva pedagoška načela prilikom izrade ovog kurikuluma: osigurati d
 
 Osiguravanjem da je sadržaj usklađen s projektima, proces postaje zanimljiviji za studente, a zadržavanje koncepata se povećava. Osim toga, kviz s niskim ulogom prije nastave usmjerava studenta prema učenju teme, dok drugi kviz nakon nastave osigurava daljnje zadržavanje. Ovaj kurikulum je dizajniran da bude fleksibilan i zabavan te se može pohađati u cijelosti ili djelomično. Projekti započinju jednostavno i postaju sve složeniji do kraja 12-tjednog ciklusa.
 
-> **Napomena o kvizovima**: Svi kvizovi nalaze se [u ovoj aplikaciji](https://red-field-0a6ddfd03.1.azurestaticapps.net/), ukupno 50 kvizova s po tri pitanja. Povezani su unutar lekcija, ali aplikacija za kviz može se pokrenuti lokalno; slijedite upute u mapi `etc/quiz-app`.
+> **Napomena o kvizovima**: Svi kvizovi nalaze se [u ovoj aplikaciji](https://ff-quizzes.netlify.app/en/ai/), ukupno 50 kvizova s po tri pitanja. Povezani su unutar lekcija, ali aplikacija za kviz može se pokrenuti lokalno; slijedite upute u mapi `etc/quiz-app`.
 
 ## Pristup izvan mreže
 

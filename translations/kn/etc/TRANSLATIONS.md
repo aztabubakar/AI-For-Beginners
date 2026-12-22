@@ -26,7 +26,7 @@ README ಗಳಂತೆ, ದಯವಿಟ್ಟು ಅಸೈನ್‌ಮೆಂಟ�
 
 3. quiz-app ನ [translations index.js ಫೈಲ್](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) ಅನ್ನು ಸಂಪಾದಿಸಿ ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಸೇರಿಸಿ.
 
-4. ಕೊನೆಗೆ, ನಿಮ್ಮ ಅನುವಾದಿತ README.md ಫೈಲ್‌ಗಳಲ್ಲಿನ ಎಲ್ಲಾ ಕ್ವಿಜ್ ಲಿಂಕ್‌ಗಳನ್ನು ನೇರವಾಗಿ ನಿಮ್ಮ ಅನುವಾದಿತ ಕ್ವಿಜ್‌ಗೆ ಸೂಚಿಸುವಂತೆ ಸಂಪಾದಿಸಿ: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 ಇಂದ https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id ಆಗಿ ಬದಲಾಯಿಸಿ
+4. ಕೊನೆಗೆ, ನಿಮ್ಮ ಅನುವಾದಿತ README.md ಫೈಲ್‌ಗಳಲ್ಲಿನ ಎಲ್ಲಾ ಕ್ವಿಜ್ ಲಿಂಕ್‌ಗಳನ್ನು ನೇರವಾಗಿ ನಿಮ್ಮ ಅನುವಾದಿತ ಕ್ವಿಜ್‌ಗೆ ಸೂಚಿಸುವಂತೆ ಸಂಪಾದಿಸಿ: https://ff-quizzes.netlify.app/en/ai/quiz/1 ಇಂದ https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id ಆಗಿ ಬದಲಾಯಿಸಿ
 
 **ಧನ್ಯವಾದಗಳು**
 

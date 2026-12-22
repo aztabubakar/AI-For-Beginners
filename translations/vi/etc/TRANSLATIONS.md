@@ -26,7 +26,7 @@ Tương tự như README, vui lòng dịch cả các bài tập.
 
 3. Chỉnh sửa [tệp index.js của bản dịch](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) trong ứng dụng câu đố để thêm ngôn ngữ của bạn.
 
-4. Cuối cùng, chỉnh sửa TẤT CẢ các liên kết câu đố trong các tệp README.md đã dịch của bạn để trỏ trực tiếp đến câu đố đã dịch của bạn: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 trở thành https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Cuối cùng, chỉnh sửa TẤT CẢ các liên kết câu đố trong các tệp README.md đã dịch của bạn để trỏ trực tiếp đến câu đố đã dịch của bạn: https://ff-quizzes.netlify.app/en/ai/quiz/1 trở thành https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **CẢM ƠN**
 

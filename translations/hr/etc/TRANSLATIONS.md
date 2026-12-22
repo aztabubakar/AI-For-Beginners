@@ -26,7 +26,7 @@ Slično kao i README datoteke, molimo vas da prevedete i zadatke.
 
 3. Uredite [index.js datoteku prijevoda](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) aplikacije za kviz kako biste dodali svoj jezik.
 
-4. Na kraju, uredite SVE poveznice za kviz u svojim prevedenim README.md datotekama kako bi direktno upućivale na vaš prevedeni kviz: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 postaje https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Na kraju, uredite SVE poveznice za kviz u svojim prevedenim README.md datotekama kako bi direktno upućivale na vaš prevedeni kviz: https://ff-quizzes.netlify.app/en/ai/quiz/1 postaje https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **HVALA**
 

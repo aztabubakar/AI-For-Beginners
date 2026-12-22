@@ -26,7 +26,7 @@ README-এর মতো, দয়া করে অ্যাসাইনমে�
 
 3. কুইজ-অ্যাপের [translations index.js ফাইল](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) সম্পাদনা করে আপনার ভাষা যোগ করুন।
 
-4. অবশেষে, আপনার অনুবাদিত README.md ফাইলগুলির সমস্ত কুইজ লিঙ্ক সম্পাদনা করুন যাতে সেগুলি সরাসরি আপনার অনুবাদিত কুইজের দিকে নির্দেশ করে: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 হবে https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. অবশেষে, আপনার অনুবাদিত README.md ফাইলগুলির সমস্ত কুইজ লিঙ্ক সম্পাদনা করুন যাতে সেগুলি সরাসরি আপনার অনুবাদিত কুইজের দিকে নির্দেশ করে: https://ff-quizzes.netlify.app/en/ai/quiz/1 হবে https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **ধন্যবাদ**
 

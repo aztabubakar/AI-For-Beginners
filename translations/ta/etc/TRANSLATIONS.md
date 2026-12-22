@@ -26,7 +26,7 @@ README-களுக்கு இணையாக, பணிகளைவும் 
 
 3. quiz-app-இன் [translations index.js file](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js)-ஐத் திருத்தி உங்கள் மொழியைச் சேர்க்கவும்.
 
-4. இறுதியாக, உங்கள் மொழிபெயர்க்கப்பட்ட README.md கோப்புகளில் உள்ள அனைத்து quiz இணைப்புகளையும் நேரடியாக உங்கள் மொழிபெயர்க்கப்பட்ட quiz-க்கு சுட்டிக்காட்டவும்: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 becomes https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. இறுதியாக, உங்கள் மொழிபெயர்க்கப்பட்ட README.md கோப்புகளில் உள்ள அனைத்து quiz இணைப்புகளையும் நேரடியாக உங்கள் மொழிபெயர்க்கப்பட்ட quiz-க்கு சுட்டிக்காட்டவும்: https://ff-quizzes.netlify.app/en/ai/quiz/1 becomes https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **நன்றி**
 

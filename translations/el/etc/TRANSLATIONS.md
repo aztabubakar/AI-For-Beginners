@@ -26,7 +26,7 @@
 
 3. Επεξεργαστείτε το [translations index.js file](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) της εφαρμογής κουίζ για να προσθέσετε τη γλώσσα σας.
 
-4. Τέλος, επεξεργαστείτε ΟΛΟΥΣ τους συνδέσμους κουίζ στα μεταφρασμένα αρχεία README.md ώστε να δείχνουν απευθείας στο μεταφρασμένο κουίζ σας: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 γίνεται https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Τέλος, επεξεργαστείτε ΟΛΟΥΣ τους συνδέσμους κουίζ στα μεταφρασμένα αρχεία README.md ώστε να δείχνουν απευθείας στο μεταφρασμένο κουίζ σας: https://ff-quizzes.netlify.app/en/ai/quiz/1 γίνεται https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **ΕΥΧΑΡΙΣΤΟΥΜΕ**
 

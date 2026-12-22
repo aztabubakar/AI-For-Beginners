@@ -26,7 +26,7 @@ Net als bij de README-bestanden, vertaal ook de opdrachten.
 
 3. Bewerk het [translations index.js-bestand](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js) van de quiz-app om je taal toe te voegen.
 
-4. Bewerk ten slotte ALLE quizlinks in je vertaalde README.md-bestanden zodat ze direct naar je vertaalde quiz verwijzen: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 wordt https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Bewerk ten slotte ALLE quizlinks in je vertaalde README.md-bestanden zodat ze direct naar je vertaalde quiz verwijzen: https://ff-quizzes.netlify.app/en/ai/quiz/1 wordt https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **BEDANKT**
 

@@ -35,7 +35,7 @@ Pinili namin ang dalawang prinsipyo ng pedagohiya habang binubuo ang kurikulum n
 
 Sa pamamagitan ng pagtiyak na ang content ay naaayon sa mga proyekto, nagiging mas nakakaengganyo ang proseso para sa mga mag-aaral at mas tumatatak ang mga konsepto. Bukod dito, ang mababang-stakes na quiz bago ang klase ay nagtatakda ng intensyon ng mag-aaral patungo sa pag-aaral ng isang paksa, habang ang pangalawang quiz pagkatapos ng klase ay nagtitiyak ng karagdagang retention. Ang kurikulum na ito ay dinisenyo upang maging flexible at masaya at maaaring kunin nang buo o bahagi lamang. Ang mga proyekto ay nagsisimula sa maliit at nagiging mas kumplikado sa pagtatapos ng 12-linggong cycle.
 
-> **Isang tala tungkol sa quizzes**: Ang lahat ng quizzes ay nakapaloob [sa app na ito](https://red-field-0a6ddfd03.1.azurestaticapps.net/), para sa kabuuang 50 quizzes na may tig-tatlong tanong bawat isa. Ang mga ito ay naka-link mula sa loob ng mga lessons ngunit ang quiz app ay maaaring patakbuhin nang lokal; sundin ang mga instruksyon sa `etc/quiz-app` folder.
+> **Isang tala tungkol sa quizzes**: Ang lahat ng quizzes ay nakapaloob [sa app na ito](https://ff-quizzes.netlify.app/en/ai/), para sa kabuuang 50 quizzes na may tig-tatlong tanong bawat isa. Ang mga ito ay naka-link mula sa loob ng mga lessons ngunit ang quiz app ay maaaring patakbuhin nang lokal; sundin ang mga instruksyon sa `etc/quiz-app` folder.
 
 ## Offline na access
 

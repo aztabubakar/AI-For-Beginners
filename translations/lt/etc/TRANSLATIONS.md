@@ -26,7 +26,7 @@ Panašiai kaip README failai, prašome išversti ir užduotis.
 
 3. Redaguokite testų programos [translations index.js failą](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js), kad pridėtumėte savo kalbą.
 
-4. Galiausiai, redaguokite VISAS testų nuorodas savo išverstame README.md faile, kad jos tiesiogiai nukreiptų į jūsų išverstą testą: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 tampa https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id
+4. Galiausiai, redaguokite VISAS testų nuorodas savo išverstame README.md faile, kad jos tiesiogiai nukreiptų į jūsų išverstą testą: https://ff-quizzes.netlify.app/en/ai/quiz/1 tampa https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id
 
 **AČIŪ**
 

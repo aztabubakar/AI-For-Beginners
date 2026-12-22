@@ -35,7 +35,7 @@ Při tvorbě tohoto kurikula jsme zvolili dva pedagogické principy: zajistit, a
 
 Zajištěním, že obsah odpovídá projektům, se proces stává pro studenty zajímavějším a zlepšuje se zapamatování konceptů. Navíc nízkostresový kvíz před hodinou nastaví studentovu pozornost na učení daného tématu, zatímco druhý kvíz po hodině zajistí další upevnění znalostí. Toto kurikulum bylo navrženo tak, aby bylo flexibilní a zábavné, a lze jej absolvovat celé nebo jen jeho část. Projekty začínají jednoduše a postupně se stávají složitějšími během 12týdenního cyklu.
 
-> **Poznámka ke kvízům**: Všechny kvízy jsou obsaženy [v této aplikaci](https://red-field-0a6ddfd03.1.azurestaticapps.net/), celkem 50 kvízů po třech otázkách. Jsou propojeny v rámci lekcí, ale aplikaci kvízů lze spustit lokálně; postupujte podle pokynů ve složce `etc/quiz-app`.
+> **Poznámka ke kvízům**: Všechny kvízy jsou obsaženy [v této aplikaci](https://ff-quizzes.netlify.app/en/ai/), celkem 50 kvízů po třech otázkách. Jsou propojeny v rámci lekcí, ale aplikaci kvízů lze spustit lokálně; postupujte podle pokynů ve složce `etc/quiz-app`.
 
 ## Offline přístup
 

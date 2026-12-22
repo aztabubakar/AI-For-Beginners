@@ -26,7 +26,7 @@ READMEと同様に、課題も翻訳してください。
 
 3. クイズアプリの[translations index.jsファイル](https://github.com/microsoft/AI-For-Beginners/blob/main/etc/quiz-app/src/assets/translations/index.js)を編集して言語を追加してください。
 
-4. 最後に、翻訳されたREADME.mdファイル内のすべてのクイズリンクを、翻訳されたクイズに直接リンクするよう編集してください: https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1 を https://red-field-0a6ddfd03.1.azurestaticapps.net/quiz/1?loc=id に変更してください。
+4. 最後に、翻訳されたREADME.mdファイル内のすべてのクイズリンクを、翻訳されたクイズに直接リンクするよう編集してください: https://ff-quizzes.netlify.app/en/ai/quiz/1 を https://ff-quizzes.netlify.app/en/ai/quiz/1?loc=id に変更してください。
 
 **ありがとうございます**
 
